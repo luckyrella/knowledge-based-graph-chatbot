@@ -1,10 +1,6 @@
-import os
-from flask_sqlalchemy import SQLAlchemy
+"""
+Re-export from database.mysql.database for backward compatibility
+"""
+from database.mysql.database import db, init_db
 
-db = SQLAlchemy()
-
-def init_db(app):
-    """Bind the SQLAlchemy instance to the app. Tables are created later in create_app()."""
-    # Ensure instance directory exists for SQLite
-    os.makedirs(app.instance_path, exist_ok=True)
-    db.init_app(app)
+__all__ = ['db', 'init_db']

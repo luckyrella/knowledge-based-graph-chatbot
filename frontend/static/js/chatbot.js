@@ -206,12 +206,14 @@ document.addEventListener('DOMContentLoaded', () => {
             const dept    = data.entities?.department || null;
             const course  = data.entities?.course     || null;
             const graphTrace = data.graph_trace || null;
+            const citations  = data.citations   || [];
+            const answerMode = data.answer_mode || '';
 
             if (intent  !== 'general_query') ctx.lastIntent = intent;
             if (dept)   ctx.lastDept   = dept;
             if (course) ctx.lastCourse = course;
 
-            addBotBubble(data.response || "I'm sorry, I couldn't find that info.", intent, graphTrace);
+            addBotBubble(data.response || "I'm sorry, I couldn't find that info.", intent, graphTrace, citations, answerMode);
             renderChips(intent);
         })
         .catch(() => {
@@ -235,7 +237,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     /* ═══════════════ BOT BUBBLE ═══════════════ */
-    function addBotBubble(rawText, intent, graphTrace) {
+    function addBotBubble(rawText, intent, graphTrace, citations = [], answerMode = '') {
         const id = ++msgId;
         const row = el('div', 'msg-row bot-row');
         row.dataset.id = id;
@@ -251,7 +253,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
         /* Meta */
         const meta = el('div', 'msg-meta bot-meta');
-        meta.innerHTML = `<i class="fas fa-robot" style="font-size:0.6rem;margin-right:3px"></i> Ari &middot; ${timeStr()}`;
+        const modeBadge = answerMode && answerMode.startsWith('gemini_llm')
+            ? ' &middot; <span class="rag-mode-pill" title="Generated with Gemini LLM grounded on retrieved sources">RAG+LLM</span>'
+            : '';
+        meta.innerHTML = `<i class="fas fa-robot" style="font-size:0.6rem;margin-right:3px"></i> Ari${modeBadge} &middot; ${timeStr()}`;
 
         /* Feedback */
         const fb = el('div', 'msg-feedback');
@@ -293,6 +298,46 @@ document.addEventListener('DOMContentLoaded', () => {
             });
 
             right.append(traceContainer);
+        }
+
+        /* Source Citations (Vector RAG) */
+        if (Array.isArray(citations) && citations.length > 0) {
+            const citContainer = el('div', 'rag-citations-container');
+            let itemsHtml = '';
+            citations.forEach(c => {
+                const idx = Number(c.index) || 0;
+                const title = escapeHtml(c.title || 'Campus Source');
+                const typeLabel = escapeHtml(c.node_type || c.source_type || 'Source');
+                const snippet = escapeHtml(c.snippet || '');
+                const url = escapeHtml(c.url || '/');
+                const scorePct = typeof c.score === 'number' ? `${Math.round(c.score * 100)}%` : '';
+                itemsHtml += `
+                    <a class="rag-citation-item" href="${url}" target="_self" title="${snippet}">
+                        <span class="rag-cit-index">[${idx}]</span>
+                        <span class="rag-cit-body">
+                            <span class="rag-cit-title">${title}</span>
+                            <span class="rag-cit-meta">${typeLabel}${scorePct ? ` &middot; match ${scorePct}` : ''}</span>
+                        </span>
+                    </a>
+                `;
+            });
+
+            citContainer.innerHTML = `
+                <div class="rag-citations-header" title="Click to view/hide retrieved source citations">
+                    <span class="rag-citations-badge"><i class="fas fa-book-open"></i> Sources (${citations.length})</span>
+                    <i class="fas fa-chevron-down rag-citations-toggle-icon"></i>
+                </div>
+                <div class="rag-citations-list">
+                    ${itemsHtml}
+                </div>
+            `;
+
+            citContainer.querySelector('.rag-citations-header').addEventListener('click', () => {
+                citContainer.classList.toggle('expanded');
+                scroll();
+            });
+
+            right.append(citContainer);
         }
 
         right.append(meta, fb);
@@ -419,6 +464,8 @@ document.addEventListener('DOMContentLoaded', () => {
         out = out.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
         /* Italic */
         out = out.replace(/(?<!\*)\*(?!\*)(.*?)(?<!\*)\*(?!\*)/g, '<em>$1</em>');
+        /* Inline citation markers like [1], [2] */
+        out = out.replace(/\[(\d{1,2})\](?!\()/g, '<sup class="rag-inline-cit">$1</sup>');
 
         /* Bullets → <ul> */
         const lines = out.split('\n');
@@ -472,6 +519,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function timeStr() {
         return new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+    }
+
+    function escapeHtml(str) {
+        return String(str)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
     }
 
     /* ═══════════════ SCROLL-TO-BOTTOM BTN ═══════════════ */

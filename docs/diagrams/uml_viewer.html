@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KG-RAG Campus Assistant — UML Diagrams (Academic Project Specification)</title>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --card-bg: #ffffff;
+      --border: #000000;
+      --text: #000000;
+      --text-muted: #333333;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+      background-color: #f4f6f8;
+      color: #000000;
+      line-height: 1.5;
+      padding: 30px 20px;
+    }
+    .container {
+      max-width: 1250px;
+      margin: 0 auto;
+    }
+    header {
+      background: #ffffff;
+      padding: 24px 30px;
+      border-radius: 8px;
+      border: 1.5px solid #000000;
+      margin-bottom: 30px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+    header h1 {
+      font-size: 26px;
+      color: #000000;
+      margin-bottom: 6px;
+      font-weight: 700;
+    }
+    header p {
+      color: #333333;
+      font-size: 15px;
+    }
+    .badge {
+      display: inline-block;
+      background: #f1f5f9;
+      color: #0f172a;
+      border: 1px solid #94a3b8;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-top: 10px;
+    }
+    .diagram-card {
+      background: #ffffff !important;
+      border: 1.5px solid #000000;
+      border-radius: 6px;
+      margin-bottom: 45px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+      page-break-inside: avoid;
+    }
+    .diagram-header {
+      background: #fafafa;
+      padding: 14px 20px;
+      border-bottom: 1.5px solid #000000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .diagram-header h2 {
+      font-size: 19px;
+      font-weight: 700;
+      color: #000000;
+    }
+    .diagram-body {
+      background: #ffffff !important;
+      padding: 40px 30px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow-x: auto;
+    }
+
+    /* Exact Academic StarUML / Monochrome Styling with generous spacing */
+    .diagram-body svg {
+      max-width: 100% !important;
+      height: auto !important;
+      background-color: #ffffff !important;
+      overflow: visible !important;
+    }
+    .diagram-body svg text,
+    .diagram-body svg tspan {
+      font-family: Arial, Helvetica, sans-serif !important;
+      fill: #000000 !important;
+      overflow: visible !important;
+    }
+    .diagram-body svg foreignObject {
+      overflow: visible !important;
+    }
+    .diagram-body svg foreignObject > div,
+    .diagram-body svg .node .label,
+    .diagram-body svg .label {
+      overflow: visible !important;
+      white-space: nowrap !important;
+      text-align: center !important;
+      word-wrap: normal !important;
+      word-break: normal !important;
+      padding: 6px 20px !important;
+    }
+    .diagram-body svg .cluster-label text,
+    .diagram-body svg .edgeLabel text,
+    .diagram-body svg .node .label text {
+      overflow: visible !important;
+    }
+    .diagram-body svg .node rect,
+    .diagram-body svg .node polygon,
+    .diagram-body svg .cluster rect {
+      stroke: #000000 !important;
+      stroke-width: 1.5px !important;
+      fill: #ffffff !important;
+    }
+    .diagram-body svg path.flowchart-link,
+    .diagram-body svg path.messageLine0,
+    .diagram-body svg path.messageLine1 {
+      stroke: #000000 !important;
+      stroke-width: 1.5px !important;
+      stroke-linejoin: miter !important;
+      stroke-linecap: square !important;
+    }
+    .diagram-body svg .marker {
+      fill: #000000 !important;
+      stroke: #000000 !important;
+    }
+
+    /* Hide mirror actors / bottom boxes in Sequence Diagram */
+    .diagram-body svg rect.actor-bottom,
+    .diagram-body svg text.actor-bottom,
+    .diagram-body svg g.actor-bottom,
+    .diagram-body svg [class*="actor-bottom"] {
+      display: none !important;
+      opacity: 0 !important;
+      visibility: hidden !important;
+    }
+
+    /* Activity Diagram Start & End Nodes */
+    .diagram-body svg .initialNode circle,
+    .diagram-body svg [id*="StartNode"] circle {
+      fill: #000000 !important;
+      stroke: #000000 !important;
+      stroke-width: 1px !important;
+    }
+    .diagram-body svg .finalBullseye circle:first-child,
+    .diagram-body svg [id*="FinalNode"] circle:first-child {
+      fill: #ffffff !important;
+      stroke: #000000 !important;
+      stroke-width: 2px !important;
+    }
+    .diagram-body svg .finalBullseye circle:last-child,
+    .diagram-body svg [id*="FinalNode"] circle:last-child {
+      fill: #000000 !important;
+      stroke: #000000 !important;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .diagram-card {
+        margin-bottom: 30px;
+        page-break-after: always;
+        border: 1px solid #000000;
+      }
+      header {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>KG-RAG: Intelligent Campus Knowledge Assistant</h1>
+      <p><strong>Institution:</strong> Sphoorthy Engineering College | <strong>Standard:</strong> Academic UML (Full Text Visibility Edition)</p>
+      <span class="badge">Complete Academic Suite: 6 Diagrams (Including 4-Tier System Architecture)</span>
+    </header>
+
+    <!-- 1. USE CASE DIAGRAM (EXACT REFERENCE CLONE) -->
+    <div class="diagram-card" id="uc-card">
+      <div class="diagram-header">
+        <h2>1. Use Case Diagram (AI Campus Knowledge Assistant)</h2>
+      </div>
+      <div class="diagram-body" style="background:#ffffff; padding: 25px 15px;">
+        <svg viewBox="0 0 940 1020" width="100%" height="960" style="background:#ffffff; max-width:940px; display:block; margin:0 auto;" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <marker id="uc-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+              <path d="M 0 1.5 L 7 5 L 0 8.5" fill="none" stroke="#000000" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </marker>
+          </defs>
+
+          <!-- System Boundary Box -->
+          <rect x="220" y="25" width="480" height="960" fill="#ffffff" stroke="#000000" stroke-width="1.8"/>
+          <text x="460" y="55" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="middle" fill="#000000">AI Campus Knowledge Assistant</text>
+
+          <!-- Upward «include» Arrows -->
+          <!-- 8 -> 7 -->
+          <line x1="460" y1="915" x2="460" y2="855" stroke="#000000" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#uc-arrow)"/>
+          <text x="460" y="888" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">«include»</text>
+
+          <!-- 7 -> 6 -->
+          <line x1="460" y1="795" x2="460" y2="735" stroke="#000000" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#uc-arrow)"/>
+          <text x="460" y="768" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">«include»</text>
+
+          <!-- 6 -> 5 -->
+          <line x1="460" y1="675" x2="460" y2="615" stroke="#000000" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#uc-arrow)"/>
+          <text x="460" y="648" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">«include»</text>
+
+          <!-- 5 -> 4 -->
+          <line x1="460" y1="555" x2="460" y2="495" stroke="#000000" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#uc-arrow)"/>
+          <text x="460" y="528" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">«include»</text>
+
+          <!-- 4 -> 3 -->
+          <line x1="460" y1="435" x2="460" y2="375" stroke="#000000" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#uc-arrow)"/>
+          <text x="460" y="408" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">«include»</text>
+
+          <!-- 3 -> 2 -->
+          <line x1="460" y1="315" x2="460" y2="255" stroke="#000000" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#uc-arrow)"/>
+          <text x="460" y="288" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">«include»</text>
+
+          <!-- 2 -> 1 -->
+          <line x1="460" y1="195" x2="460" y2="135" stroke="#000000" stroke-width="1.4" stroke-dasharray="5,4" marker-end="url(#uc-arrow)"/>
+          <text x="460" y="168" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">«include»</text>
+
+          <!-- 8 Vertical Use Case Ovals -->
+          <!-- Oval 1: Top -->
+          <g>
+            <ellipse cx="460" cy="105" rx="195" ry="26" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+            <text x="460" y="110" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#000000">Generate &amp; Download Syllabus / Material PDF</text>
+          </g>
+
+          <!-- Oval 2 -->
+          <g>
+            <ellipse cx="460" cy="225" rx="195" ry="26" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+            <text x="460" y="230" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#000000">Calculate Semester Fees &amp; Scholarship</text>
+          </g>
+
+          <!-- Oval 3 -->
+          <g>
+            <ellipse cx="460" cy="345" rx="195" ry="26" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+            <text x="460" y="350" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#000000">Retrieve Faculty Profile, Cabin &amp; Timetable</text>
+          </g>
+
+          <!-- Oval 4 -->
+          <g>
+            <ellipse cx="460" cy="465" rx="195" ry="26" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+            <text x="460" y="470" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#000000">Query Campus Knowledge Graph</text>
+          </g>
+
+          <!-- Oval 5 -->
+          <g>
+            <ellipse cx="460" cy="585" rx="195" ry="26" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+            <text x="460" y="590" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#000000">Extract Entities &amp; Dialogue Context</text>
+          </g>
+
+          <!-- Oval 6 -->
+          <g>
+            <ellipse cx="460" cy="705" rx="195" ry="26" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+            <text x="460" y="710" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#000000">Classify Query Intent</text>
+          </g>
+
+          <!-- Oval 7 -->
+          <g>
+            <ellipse cx="460" cy="825" rx="195" ry="26" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+            <text x="460" y="830" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#000000">Input Natural Language Campus Query</text>
+          </g>
+
+          <!-- Oval 8: Bottom -->
+          <g>
+            <ellipse cx="460" cy="945" rx="195" ry="26" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+            <text x="460" y="950" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" text-anchor="middle" fill="#000000">View Detection Results &amp; Campus Map</text>
+          </g>
+
+          <!-- Left Actor: Student / Campus User (Bottom-Left) -->
+          <g id="actor-student">
+            <!-- Stick Figure -->
+            <circle cx="85" cy="855" r="15" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+            <line x1="85" y1="870" x2="85" y2="905" stroke="#000000" stroke-width="1.6"/>
+            <line x1="62" y1="880" x2="108" y2="880" stroke="#000000" stroke-width="1.6"/>
+            <line x1="85" y1="905" x2="66" y2="938" stroke="#000000" stroke-width="1.6"/>
+            <line x1="85" y1="905" x2="104" y2="938" stroke="#000000" stroke-width="1.6"/>
+            <text x="85" y="962" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#000000">Student /</text>
+            <text x="85" y="978" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#000000">Campus User</text>
+
+            <!-- Straight Lines to Ovals 7 & 8 -->
+            <line x1="108" y1="880" x2="265" y2="832" stroke="#000000" stroke-width="1.5" marker-end="url(#uc-arrow)"/>
+            <line x1="104" y1="910" x2="265" y2="942" stroke="#000000" stroke-width="1.5" marker-end="url(#uc-arrow)"/>
+          </g>
+
+          <!-- Right Actor: College Administrator (Mid-Right) -->
+          <g id="actor-admin">
+            <!-- Stick Figure -->
+            <circle cx="830" cy="435" r="15" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+            <line x1="830" y1="450" x2="830" y2="485" stroke="#000000" stroke-width="1.6"/>
+            <line x1="807" y1="460" x2="853" y2="460" stroke="#000000" stroke-width="1.6"/>
+            <line x1="830" y1="485" x2="811" y2="518" stroke="#000000" stroke-width="1.6"/>
+            <line x1="830" y1="485" x2="849" y2="518" stroke="#000000" stroke-width="1.6"/>
+            <text x="830" y="542" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#000000">College</text>
+            <text x="830" y="558" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" text-anchor="middle" fill="#000000">Administrator</text>
+
+            <!-- Straight Lines to Ovals 1, 2, 3, 4, 5, 8 -->
+            <line x1="807" y1="450" x2="620" y2="120" stroke="#000000" stroke-width="1.5" marker-end="url(#uc-arrow)"/>
+            <line x1="807" y1="455" x2="635" y2="235" stroke="#000000" stroke-width="1.5" marker-end="url(#uc-arrow)"/>
+            <line x1="807" y1="460" x2="645" y2="350" stroke="#000000" stroke-width="1.5" marker-end="url(#uc-arrow)"/>
+            <line x1="807" y1="465" x2="655" y2="465" stroke="#000000" stroke-width="1.5" marker-end="url(#uc-arrow)"/>
+            <line x1="807" y1="470" x2="645" y2="580" stroke="#000000" stroke-width="1.5" marker-end="url(#uc-arrow)"/>
+            <line x1="820" y1="520" x2="635" y2="940" stroke="#000000" stroke-width="1.5" marker-end="url(#uc-arrow)"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <!-- 2. CLASS DIAGRAM -->
+    <div class="diagram-card">
+      <div class="diagram-header">
+        <h2>2. Class Diagram (Actor / Role-Based Model)</h2>
+      </div>
+      <div class="diagram-body">
+        <pre class="mermaid">
+%%{init: {'theme': 'base', 'themeVariables': {'background': '#ffffff', 'primaryColor': '#ffffff', 'primaryBorderColor': '#000000', 'primaryTextColor': '#000000', 'lineColor': '#000000', 'secondaryColor': '#ffffff', 'tertiaryColor': '#ffffff', 'fontSize': '13px', 'fontFamily': 'Arial, sans-serif'}}}%%
+classDiagram
+    class StudentUser {
+        -student_id : String
+        -department : String
+        -current_semester : int
+        -session_token : String
+        +input_natural_language_query() : String
+        +explore_interactive_graph() : GraphView
+        +download_curriculum_syllabus() : File
+        +submit_interaction_feedback() : void
+    }
+
+    class CollegeAdministrator {
+        -admin_id : String
+        -role_type : String
+        -privilege_zone : String
+        +verify_kg_entities() : void
+        +review_nlp_intent_mapping() : void
+        +calculate_tuition_fee_structure() : void
+        +download_audit_latency_report() : void
+    }
+
+    StudentUser --> CollegeAdministrator : ▼ submits query for knowledge graph resolution
+        </pre>
+      </div>
+    </div>
+
+    <!-- 3. ACTIVITY DIAGRAM -->
+    <div class="diagram-card" id="act-card">
+      <div class="diagram-header">
+        <h2>3. Activity Diagram (Sequential Execution Pipeline)</h2>
+      </div>
+      <div class="diagram-body" id="act-container">
+        <pre class="mermaid">
+%%{init: {'theme': 'base', 'flowchart': {'curve': 'linear', 'htmlLabels': true, 'useMaxWidth': false, 'nodeSpacing': 35, 'rankSpacing': 35, 'padding': 25}, 'themeVariables': {'background': '#ffffff', 'primaryColor': '#ffffff', 'primaryBorderColor': '#000000', 'primaryTextColor': '#000000', 'lineColor': '#000000', 'secondaryColor': '#ffffff', 'tertiaryColor': '#ffffff', 'fontSize': '13px', 'fontFamily': 'Arial, sans-serif'}}}%%
+flowchart TD
+    StartNode(( )) --> A1["Input Natural Language Campus Query"]
+    A1 --> A2["Extract Tokens & Fetch Active Session Context"]
+    A2 --> A3["Execute Intent Classification Engine"]
+    A3 --> A4["Extract Named Entities and Slot Values"]
+    A4 --> A5["Traverse Directed Knowledge Graph"]
+    A5 --> A6["Query Multi-Hop Relationships and Properties"]
+    A6 --> A7["Evaluate Multi-Hop Path & Grounded Graph Evidence"]
+    A7 --> A8["Synthesize Verified Response with Subgraph Facts"]
+    A8 --> A9["Plot Campus Infrastructure on Interactive Vis.js Map"]
+    A9 --> A10["Generate Formatted Answer & PDF Material Download"]
+    A10 --> FinalNode((( )))
+
+    classDef initialNode fill:#000000,stroke:#000000,stroke-width:1px;
+    classDef finalBullseye fill:#000000,stroke:#000000,stroke-width:2px;
+    class StartNode initialNode;
+    class FinalNode finalBullseye;
+        </pre>
+      </div>
+    </div>
+
+    <!-- 4. SEQUENCE DIAGRAM (ENLARGED ACADEMIC FORMAT: mirrorActors=false) -->
+    <div class="diagram-card" id="seq-card">
+      <div class="diagram-header">
+        <h2>4. Sequence Diagram (Campus Query Interaction Pipeline)</h2>
+      </div>
+      <div class="diagram-body" id="seq-container" style="padding: 40px 20px; overflow-x: auto; background: #ffffff;">
+        <svg viewBox="0 0 1130 730" width="100%" height="700" style="background:#ffffff; max-width:1130px; display:block; margin:0 auto;" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <marker id="seq-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+              <path d="M 0 1.5 L 7 5 L 0 8.5" fill="none" stroke="#000000" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </marker>
+            <marker id="seq-arrow-filled" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+              <path d="M 0 1.5 L 7 5 L 0 8.5 z" fill="#000000" stroke="#000000"/>
+            </marker>
+          </defs>
+
+          <!-- 1. Top Participant Boxes Only (Zero Bottom Boxes) -->
+          <rect x="30" y="25" width="140" height="42" rx="2" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+          <text x="100" y="51" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#000000">Student / User</text>
+          <line x1="100" y1="67" x2="100" y2="695" stroke="#000000" stroke-width="1.2" stroke-dasharray="4,4"/>
+
+          <rect x="210" y="25" width="140" height="42" rx="2" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+          <text x="280" y="51" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#000000">Web UI</text>
+          <line x1="280" y1="67" x2="280" y2="695" stroke="#000000" stroke-width="1.2" stroke-dasharray="4,4"/>
+
+          <rect x="400" y="25" width="140" height="42" rx="2" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+          <text x="470" y="51" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#000000">NLP Processor</text>
+          <line x1="470" y1="67" x2="470" y2="695" stroke="#000000" stroke-width="1.2" stroke-dasharray="4,4"/>
+
+          <rect x="590" y="25" width="140" height="42" rx="2" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+          <text x="660" y="51" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#000000">KG Query Engine</text>
+          <line x1="660" y1="67" x2="660" y2="695" stroke="#000000" stroke-width="1.2" stroke-dasharray="4,4"/>
+
+          <rect x="780" y="25" width="140" height="42" rx="2" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+          <text x="850" y="51" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#000000">Neo4j Service</text>
+          <line x1="850" y1="67" x2="850" y2="695" stroke="#000000" stroke-width="1.2" stroke-dasharray="4,4"/>
+
+          <rect x="960" y="25" width="140" height="42" rx="2" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+          <text x="1030" y="51" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" fill="#000000">Database</text>
+          <line x1="1030" y1="67" x2="1030" y2="695" stroke="#000000" stroke-width="1.2" stroke-dasharray="4,4"/>
+
+          <!-- 2. Message 1: Student -> WebUI -->
+          <line x1="100" y1="110" x2="275" y2="110" stroke="#000000" stroke-width="1.5" marker-end="url(#seq-arrow-filled)"/>
+          <text x="190" y="100" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle" fill="#000000">Input natural language campus query</text>
+
+          <!-- Message 2: WebUI -> NLP -->
+          <line x1="280" y1="160" x2="465" y2="160" stroke="#000000" stroke-width="1.5" marker-end="url(#seq-arrow-filled)"/>
+          <text x="375" y="150" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle" fill="#000000">Send input query and context</text>
+
+          <!-- Message 3: NLP Self-Call (Sharp 90° Orthogonal Right-Angled Straight Line, NO CURVES) -->
+          <path d="M 470 200 L 525 200 L 525 240 L 475 240" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="square" marker-end="url(#seq-arrow-filled)"/>
+          <text x="535" y="225" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500" fill="#000000">Classify intent &amp; extract entities</text>
+
+          <!-- Message 4: NLP --> WebUI -->
+          <line x1="470" y1="280" x2="285" y2="280" stroke="#000000" stroke-width="1.4" stroke-dasharray="4,4" marker-end="url(#seq-arrow)"/>
+          <text x="375" y="270" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle" fill="#000000">Return resolved intent &amp; entities</text>
+
+          <!-- Message 5: WebUI -> KG -->
+          <line x1="280" y1="330" x2="655" y2="330" stroke="#000000" stroke-width="1.5" marker-end="url(#seq-arrow-filled)"/>
+          <text x="467" y="320" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle" fill="#000000">Query knowledge graph with entities</text>
+
+          <!-- Message 6: KG Self-Call (Sharp 90° Orthogonal Right-Angled Straight Line, NO CURVES) -->
+          <path d="M 660 370 L 715 370 L 715 410 L 665 410" fill="none" stroke="#000000" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="square" marker-end="url(#seq-arrow-filled)"/>
+          <text x="725" y="395" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="500" fill="#000000">Traverse NetworkX DiGraph paths</text>
+
+          <!-- Message 7: KG -> Neo4j -->
+          <line x1="660" y1="450" x2="845" y2="450" stroke="#000000" stroke-width="1.5" marker-end="url(#seq-arrow-filled)"/>
+          <text x="755" y="440" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle" fill="#000000">Fetch graph properties &amp; relationships</text>
+
+          <!-- Message 8: Neo4j --> WebUI -->
+          <line x1="850" y1="500" x2="285" y2="500" stroke="#000000" stroke-width="1.4" stroke-dasharray="4,4" marker-end="url(#seq-arrow)"/>
+          <text x="565" y="490" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle" fill="#000000">Return matched subgraphs &amp; facts</text>
+
+          <!-- Message 9: WebUI -> DB -->
+          <line x1="280" y1="550" x2="1025" y2="550" stroke="#000000" stroke-width="1.5" marker-end="url(#seq-arrow-filled)"/>
+          <text x="655" y="540" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle" fill="#000000">Save conversation record &amp; latency</text>
+
+          <!-- Message 10: DB --> WebUI -->
+          <line x1="1030" y1="600" x2="285" y2="600" stroke="#000000" stroke-width="1.4" stroke-dasharray="4,4" marker-end="url(#seq-arrow)"/>
+          <text x="655" y="590" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle" fill="#000000">Acknowledge record stored</text>
+
+          <!-- Message 11: WebUI --> Student -->
+          <line x1="280" y1="650" x2="105" y2="650" stroke="#000000" stroke-width="1.4" stroke-dasharray="4,4" marker-end="url(#seq-arrow)"/>
+          <text x="190" y="640" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle" fill="#000000">Display verified answer and interactive graph</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- 5. DEPLOYMENT DIAGRAM -->
+    <div class="diagram-card">
+      <div class="diagram-header">
+        <h2>5. Deployment Diagram (3-Tier Physical Architecture)</h2>
+      </div>
+      <div class="diagram-body">
+        <pre class="mermaid">
+%%{init: {'theme': 'base', 'flowchart': {'curve': 'linear', 'htmlLabels': true, 'useMaxWidth': false, 'nodeSpacing': 50, 'rankSpacing': 50, 'padding': 20}, 'themeVariables': {'background': '#ffffff', 'primaryColor': '#ffffff', 'primaryBorderColor': '#000000', 'primaryTextColor': '#000000', 'lineColor': '#000000', 'secondaryColor': '#ffffff', 'tertiaryColor': '#ffffff', 'fontSize': '13px', 'fontFamily': 'Arial, sans-serif'}}}%%
+flowchart TD
+    subgraph ClientNode ["Student Client Device"]
+        C1["Web Browser<br/>Interface UI"]
+        C2["Interactive Canvas<br/>Graph Visualizer"]
+    end
+
+    subgraph ServerNode ["AI Processing Server Engine"]
+        subgraph ServerRow1 ["Execution Core Services"]
+            S1["Flask Web<br/>Application Core"]
+            S2["NLP Intent Engine<br/>Intent Classifier"]
+        end
+        subgraph ServerRow2 ["Graph Services Core"]
+            S3["NetworkX DiGraph<br/>In-Memory Cache"]
+            S4["KG Traversal<br/>Query Engine"]
+            S5["Markdown Response<br/>Synthesizer Engine"]
+        end
+    end
+
+    subgraph DBNode ["Database Server System"]
+        subgraph StorageDir ["Storage Directory"]
+            D1["college_data.json<br/>& faculty_data.json"]
+            D2["Exported Syllabus &<br/>Study Material PDFs"]
+        end
+        DBCyl[("MySQL / SQLite DB<br/>& Neo4j Graph DB")]
+    end
+
+    ClientNode -- "HTTPS / REST API" --> ServerNode
+    ServerNode -- "TCP / IP Connection" --> DBNode
+        </pre>
+      </div>
+    </div>
+
+    <!-- 6. SYSTEM ARCHITECTURE DIAGRAM (4-TIER ENTERPRISE ARCHITECTURE) -->
+    <div class="diagram-card" id="arch-card">
+      <div class="diagram-header">
+        <h2>6. System Architecture Diagram (4-Tier Enterprise Layered Architecture)</h2>
+      </div>
+      <div class="diagram-body" style="background:#ffffff; padding: 30px 20px; display:flex; flex-direction:column; align-items:center;">
+        <!-- Pixel-Perfect Vector SVG -->
+        <svg viewBox="0 0 940 700" width="100%" height="680" style="background:#ffffff; max-width:940px; display:block; margin:0 auto;" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <marker id="arch-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+              <path d="M 0 1.5 L 7 5 L 0 8.5" fill="none" stroke="#000000" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </marker>
+          </defs>
+
+          <!-- 1. PRESENTATION LAYER -->
+          <rect x="30" y="20" width="880" height="95" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.8"/>
+          <rect x="30" y="20" width="880" height="32" rx="3" fill="#fafafa" stroke="#000000" stroke-width="1.8"/>
+          <text x="470" y="42" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1" text-anchor="middle" fill="#000000">PRESENTATION LAYER</text>
+          <text x="470" y="85" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="500" text-anchor="middle" fill="#000000">• HTML5/CSS3 Glassmorphic UI&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• Jinja2 Templates&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• Vis.js Force-Directed Graph UI</text>
+
+          <!-- Arrow 1 -> 2 -->
+          <line x1="470" y1="115" x2="470" y2="168" stroke="#000000" stroke-width="1.5" marker-end="url(#arch-arrow)"/>
+          <rect x="330" y="132" width="280" height="22" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+          <text x="470" y="147" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#000000">HTTP REST API Endpoints</text>
+
+          <!-- 2. APPLICATION & SECURITY LAYER -->
+          <rect x="30" y="170" width="880" height="110" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.8"/>
+          <rect x="30" y="170" width="880" height="32" rx="3" fill="#fafafa" stroke="#000000" stroke-width="1.8"/>
+          <text x="470" y="192" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1" text-anchor="middle" fill="#000000">APPLICATION &amp; SECURITY LAYER</text>
+          <text x="470" y="230" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500" text-anchor="middle" fill="#000000">• Flask 3.1.1 Modular Blueprints&nbsp;&nbsp;&nbsp;&nbsp;• Flask-Login Session Auth&nbsp;&nbsp;&nbsp;&nbsp;• Role-Based Access Control RBAC</text>
+          <text x="470" y="258" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500" text-anchor="middle" fill="#000000">• Flask-WTF CSRF Protection&nbsp;&nbsp;&nbsp;&nbsp;• Flask-Limiter Rate Throttling&nbsp;&nbsp;&nbsp;&nbsp;• PBKDF2-SHA256 Password Hash</text>
+
+          <!-- Arrow 2 -> 3 -->
+          <line x1="470" y1="280" x2="470" y2="333" stroke="#000000" stroke-width="1.5" marker-end="url(#arch-arrow)"/>
+
+          <!-- 3. NLP & INTENT ROUTING LAYER -->
+          <rect x="30" y="335" width="880" height="135" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.8"/>
+          <rect x="30" y="335" width="880" height="32" rx="3" fill="#fafafa" stroke="#000000" stroke-width="1.8"/>
+          <text x="470" y="357" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1" text-anchor="middle" fill="#000000">NLP &amp; INTENT ROUTING LAYER</text>
+          <text x="60" y="392" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500" fill="#000000">• Deterministic Keyword-Priority Matching</text>
+          <text x="60" y="415" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500" fill="#000000">• Scikit-learn TF-IDF Vectorizer &amp; Cosine Similarity</text>
+          <text x="60" y="438" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500" fill="#000000">• Regex Entity Extraction &amp; difflib Fuzzy String Matching</text>
+          <text x="60" y="461" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500" fill="#000000">• Multi-Turn Dialogue State Tracking</text>
+
+          <!-- Arrow 3 -> 4 -->
+          <line x1="470" y1="470" x2="470" y2="523" stroke="#000000" stroke-width="1.5" marker-end="url(#arch-arrow)"/>
+          <rect x="330" y="487" width="280" height="22" fill="#ffffff" stroke="#000000" stroke-width="1"/>
+          <text x="470" y="502" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#000000">Dispatched Cypher / NetworkX Queries</text>
+
+          <!-- 4. KNOWLEDGE GRAPH & PERSISTENCE LAYER -->
+          <rect x="30" y="525" width="880" height="135" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.8"/>
+          <rect x="30" y="525" width="880" height="32" rx="3" fill="#fafafa" stroke="#000000" stroke-width="1.8"/>
+          <text x="470" y="547" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="1" text-anchor="middle" fill="#000000">KNOWLEDGE GRAPH &amp; PERSISTENCE LAYER</text>
+          <text x="60" y="582" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500" fill="#000000">• In-Memory Engine: NetworkX 3.4.2 DiGraph Traversal</text>
+          <text x="60" y="605" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500" fill="#000000">• Cloud Graph DB: Neo4j Cloud Aura Cypher Engine</text>
+          <text x="60" y="628" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500" fill="#000000">• Relational Storage: SQLite &amp; PostgreSQL via Flask-SQLAlchemy</text>
+          <text x="60" y="651" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="500" fill="#000000">• Formal Ontology Validation: 24+ Entity Types, 30+ Strict Typed Relational Edges</text>
+        </svg>
+
+        <div style="width:100%; margin-top:35px; border-top:1px dashed #000000; padding-top:25px;">
+          <h3 style="font-size:16px; margin-bottom:15px; font-weight:700;">Mermaid Component Breakdown</h3>
+          <pre class="mermaid">
+%%{init: {'theme': 'base', 'flowchart': {'curve': 'linear', 'htmlLabels': true, 'useMaxWidth': false, 'nodeSpacing': 30, 'rankSpacing': 45, 'padding': 20}, 'themeVariables': {'background': '#ffffff', 'primaryColor': '#ffffff', 'primaryBorderColor': '#000000', 'primaryTextColor': '#000000', 'lineColor': '#000000', 'secondaryColor': '#ffffff', 'tertiaryColor': '#ffffff', 'fontSize': '13px', 'fontFamily': 'Arial, sans-serif'}}}%%
+flowchart TD
+    subgraph L1 ["1. PRESENTATION LAYER"]
+        direction LR
+        P1["HTML5 / CSS3 Glassmorphic UI"]
+        P2["Jinja2 Server Templates"]
+        P3["Vis.js Force-Directed Graph UI"]
+    end
+
+    subgraph L2 ["2. APPLICATION & SECURITY LAYER"]
+        direction TB
+        subgraph L2_A ["Web Core & Auth"]
+            A1["Flask 3.1.1 Modular Blueprints"]
+            A2["Flask-Login Session Auth"]
+            A3["Role-Based Access Control RBAC"]
+        end
+        subgraph L2_B ["Security & Hardening"]
+            A4["Flask-WTF CSRF Protection"]
+            A5["Flask-Limiter Rate Throttling"]
+            A6["PBKDF2-SHA256 Password Hash"]
+        end
+    end
+
+    subgraph L3 ["3. NLP & INTENT ROUTING LAYER"]
+        direction TB
+        N1["Deterministic Keyword-Priority Matching"]
+        N2["Scikit-learn TF-IDF Vectorizer & Cosine Similarity"]
+        N3["Regex Entity Extraction & difflib Fuzzy String Matching"]
+        N4["Multi-Turn Dialogue State Tracking"]
+    end
+
+    subgraph L4 ["4. KNOWLEDGE GRAPH & PERSISTENCE LAYER"]
+        direction TB
+        G1["In-Memory Engine: NetworkX 3.4.2 DiGraph Traversal"]
+        G2["Cloud Graph DB: Neo4j Cloud Aura Cypher Engine"]
+        G3["Relational Storage: SQLite & PostgreSQL via Flask-SQLAlchemy"]
+        G4["Formal Ontology Validation: 24+ Entity Types, 30+ Strict Typed Relational Edges"]
+    end
+
+    L1 -- "HTTP REST API Endpoints" --> L2
+    L2 --> L3
+    L3 -- "Dispatched Cypher / NetworkX Queries" --> L4
+          </pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    mermaid.initialize({
+      startOnLoad: true,
+      sequence: {
+        mirrorActors: false
+      },
+      flowchart: {
+        curve: 'linear',
+        htmlLabels: true,
+        useMaxWidth: false,
+        padding: 20
+      },
+      theme: 'base',
+      themeVariables: {
+        background: '#ffffff',
+        primaryColor: '#ffffff',
+        primaryBorderColor: '#000000',
+        primaryTextColor: '#000000',
+        lineColor: '#000000',
+        secondaryColor: '#ffffff',
+        tertiaryColor: '#ffffff',
+        fontFamily: 'Arial, Helvetica, sans-serif',
+        fontSize: '13px'
+      }
+    });
+
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        // 1. Post-process Activity Diagram: Ensure solid black initial node & perfect bullseye final node
+        const actStart = document.querySelector('[id*="StartNode"] circle');
+        if (actStart) {
+          actStart.setAttribute('fill', '#000000');
+          actStart.setAttribute('stroke', '#000000');
+          actStart.setAttribute('r', '14');
+        }
+        const actFinalOuter = document.querySelector('[id*="FinalNode"] circle:first-child');
+        const actFinalInner = document.querySelector('[id*="FinalNode"] circle:last-child');
+        if (actFinalOuter && actFinalInner) {
+          actFinalOuter.setAttribute('fill', '#ffffff');
+          actFinalOuter.setAttribute('stroke', '#000000');
+          actFinalOuter.setAttribute('stroke-width', '2');
+          actFinalOuter.setAttribute('r', '15');
+
+          actFinalInner.setAttribute('fill', '#000000');
+          actFinalInner.setAttribute('stroke', '#000000');
+          actFinalInner.setAttribute('r', '9');
+        }
+
+        // 2. Post-process Sequence Diagram: Right-angled orthogonal self-calls & remove bottom boxes
+        const seqSvg = document.querySelector('#seq-container svg');
+        if (seqSvg) {
+          // Remove any bottom actor boxes if still present
+          const actorBoxes = seqSvg.querySelectorAll('rect.actor, g.actor');
+          if (actorBoxes.length > 6) {
+            // Remove the second half (bottom duplicates)
+            for (let i = 6; i < actorBoxes.length; i++) {
+              actorBoxes[i].style.display = 'none';
+            }
+          }
+          const actorTexts = seqSvg.querySelectorAll('text.actor');
+          if (actorTexts.length > 6) {
+            for (let i = 6; i < actorTexts.length; i++) {
+              actorTexts[i].style.display = 'none';
+            }
+          }
+
+          // Orthogonal right-angled loops
+          const paths = seqSvg.querySelectorAll('path');
+          paths.forEach(p => {
+            const d = p.getAttribute('d');
+            if (!d) return;
+            const mMatch = d.match(/^M\s*([\d.]+)[,\s]+([\d.]+)/);
+            const endMatch = d.match(/[,\s]([\d.]+)[,\s]+([\d.]+)$/);
+            if (mMatch && endMatch) {
+              const startX = parseFloat(mMatch[1]);
+              const startY = parseFloat(mMatch[2]);
+              const endX = parseFloat(endMatch[1]);
+              const endY = parseFloat(endMatch[2]);
+              if (Math.abs(startX - endX) < 8 && Math.abs(startY - endY) > 10) {
+                const loopWidth = 42;
+                const orthoD = `M ${startX} ${startY} L ${startX + loopWidth} ${startY} L ${startX + loopWidth} ${endY} L ${endX} ${endY}`;
+                p.setAttribute('d', orthoD);
+                p.style.strokeLinejoin = 'miter';
+                p.style.strokeLinecap = 'square';
+              }
+            }
+          });
+        }
+      }, 350);
+    });
+  </script>
+</body>
+</html>

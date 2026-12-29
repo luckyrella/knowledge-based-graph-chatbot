@@ -242,12 +242,14 @@ From [`admin/routes.py`](file:///c:/Users/lucky/JC-Rella%20Su-6372/major%20proje
 | Layer | Technology |
 |---|---|
 | **Backend** | Python, Flask 3.1 |
-| **Knowledge Graph** | NetworkX (Directed Graph) |
+| **Cloud Graph Database** | Neo4j Cloud Aura (Cypher Query Language) |
+| **In-Memory Graph Engine** | NetworkX (Directed Graph - DiGraph) |
 | **NLP / ML** | scikit-learn (TF-IDF, Cosine Similarity) |
-| **Database** | SQLite (via Flask-SQLAlchemy) / PostgreSQL-ready |
-| **Authentication** | Flask-Login (multi-role: admin, student, faculty) |
-| **Frontend** | HTML/CSS/JS, Jinja2 templates, chatbot widget |
-| **Visualization** | D3.js (KG visualization), Mermaid (ER diagrams) |
+| **Database** | SQLite (development) / PostgreSQL (production) via Flask-SQLAlchemy |
+| **Authentication & RBAC** | Flask-Login (multi-role: admin, student, faculty) |
+| **Security & Defense** | Flask-WTF (CSRF Protection), Flask-Limiter (Rate Limiting), Werkzeug |
+| **Frontend** | HTML5/CSS3 glassmorphism, Jinja2 templates, interactive Ari chatbot |
+| **Visualization** | Vis.js Network (interactive force-directed KG), Mermaid (ER schemas) |
 | **Deployment** | Gunicorn, Render (render.yaml) |
 
 ---

@@ -1,0 +1,1716 @@
+{
+  "_type": "Project",
+  "_id": "AAAAAAf317c8d60ef14e37b8",
+  "name": "KG_RAG_Campus_Assistant",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "AAAAAAc3d1e378d67b4a9ea1",
+      "_parent": {
+        "$ref": "AAAAAAf317c8d60ef14e37b8"
+      },
+      "name": "Sphoorthy_Engineering_College_KG_RAG_Model",
+      "ownedElements": [
+        {
+          "_type": "UMLUseCaseDiagram",
+          "_id": "AAAAAAb75721a59eeb43e796",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "Use Case Diagram",
+          "ownedViews": [
+            {
+              "_type": "UMLActorView",
+              "_id": "AAAAAA6a3a8a8431554f9994",
+              "_parent": {
+                "$ref": "AAAAAAb75721a59eeb43e796"
+              },
+              "model": {
+                "$ref": "AAAAAAbc6d73f8c80c455ea4"
+              },
+              "left": 40,
+              "top": 600,
+              "width": 140,
+              "height": 95
+            },
+            {
+              "_type": "UMLActorView",
+              "_id": "AAAAAAe63c442f0490416787",
+              "_parent": {
+                "$ref": "AAAAAAb75721a59eeb43e796"
+              },
+              "model": {
+                "$ref": "AAAAAAa68296fd51e746bdab"
+              },
+              "left": 730,
+              "top": 300,
+              "width": 150,
+              "height": 95
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "AAAAAA55d2ffb1a98743c29a",
+              "_parent": {
+                "$ref": "AAAAAAb75721a59eeb43e796"
+              },
+              "model": {
+                "$ref": "AAAAAAd2eac5e677ab4c1bb3"
+              },
+              "left": 240,
+              "top": 60,
+              "width": 420,
+              "height": 55
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "AAAAAA219a8fcde0eb492699",
+              "_parent": {
+                "$ref": "AAAAAAb75721a59eeb43e796"
+              },
+              "model": {
+                "$ref": "AAAAAA2cff849426f84a099f"
+              },
+              "left": 240,
+              "top": 145,
+              "width": 420,
+              "height": 55
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "AAAAAA6afdac6668754765a1",
+              "_parent": {
+                "$ref": "AAAAAAb75721a59eeb43e796"
+              },
+              "model": {
+                "$ref": "AAAAAA6c97a4de196f4a1099"
+              },
+              "left": 240,
+              "top": 230,
+              "width": 420,
+              "height": 55
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "AAAAAA9d3012144a64471cbd",
+              "_parent": {
+                "$ref": "AAAAAAb75721a59eeb43e796"
+              },
+              "model": {
+                "$ref": "AAAAAA6eb9e69b009d49c296"
+              },
+              "left": 240,
+              "top": 315,
+              "width": 420,
+              "height": 55
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "AAAAAAc2a6f9244ea14023b5",
+              "_parent": {
+                "$ref": "AAAAAAb75721a59eeb43e796"
+              },
+              "model": {
+                "$ref": "AAAAAA39820ae4633b40229c"
+              },
+              "left": 240,
+              "top": 400,
+              "width": 420,
+              "height": 55
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "AAAAAAe2a6867657b74a80ae",
+              "_parent": {
+                "$ref": "AAAAAAb75721a59eeb43e796"
+              },
+              "model": {
+                "$ref": "AAAAAAfe39a451a0a240f7ae"
+              },
+              "left": 240,
+              "top": 485,
+              "width": 420,
+              "height": 55
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "AAAAAA925019feb45c4d15a8",
+              "_parent": {
+                "$ref": "AAAAAAb75721a59eeb43e796"
+              },
+              "model": {
+                "$ref": "AAAAAA4c1f3494520b4de1ba"
+              },
+              "left": 240,
+              "top": 570,
+              "width": 420,
+              "height": 55
+            },
+            {
+              "_type": "UMLUseCaseView",
+              "_id": "AAAAAA60814ba77bf34b1794",
+              "_parent": {
+                "$ref": "AAAAAAb75721a59eeb43e796"
+              },
+              "model": {
+                "$ref": "AAAAAAd047f8a99b8d4770a1"
+              },
+              "left": 240,
+              "top": 655,
+              "width": 420,
+              "height": 55
+            }
+          ]
+        },
+        {
+          "_type": "UMLClassDiagram",
+          "_id": "AAAAAAce580397c27543c98c",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "Class Diagram (Actor/Role-Based)",
+          "ownedViews": [
+            {
+              "_type": "UMLClassView",
+              "_id": "AAAAAA48c4653a1da1428393",
+              "_parent": {
+                "$ref": "AAAAAAce580397c27543c98c"
+              },
+              "model": {
+                "$ref": "AAAAAA0b9ae49b627045e69b"
+              },
+              "left": 150,
+              "top": 60,
+              "width": 400,
+              "height": 200
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "AAAAAA39b6be3022ec4f7d9a",
+              "_parent": {
+                "$ref": "AAAAAAce580397c27543c98c"
+              },
+              "model": {
+                "$ref": "AAAAAA5aae05f54372466da8"
+              },
+              "left": 150,
+              "top": 360,
+              "width": 400,
+              "height": 200
+            }
+          ]
+        },
+        {
+          "_type": "UMLActivity",
+          "_id": "AAAAAAf077c0ca40504b238d",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "Campus Assistant Workflow Activity",
+          "nodes": [
+            {
+              "_type": "UMLInitialNode",
+              "_id": "AAAAAAd92782287a5b47ecb5",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "name": "Start"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAAAa0739a4eb6af449d8a",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "name": "Input Natural Language Campus Query"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAAA5b1ca086d45140a181",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "name": "Extract Tokens & Fetch Active Session Context"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAAA72d8608b2f20482781",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "name": "Execute Intent Classification Engine"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAAA59c0d980bd5441229e",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "name": "Extract Named Entities and Slot Values"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAAAcfe4d1325ef44279b7",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "name": "Traverse Directed Knowledge Graph"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAAA703618387c654b31b8",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "name": "Query Multi-Hop Relationships and Properties"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAAA0e5396c266574c36a4",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "name": "Evaluate Multi-Hop Path & Grounded Graph Evidence"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAAA85ee26c86e384f37ac",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "name": "Synthesize Verified Response with Subgraph Facts"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAAA457b4927e9bc49ea91",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "name": "Plot Campus Infrastructure on Interactive Vis.js Map"
+            },
+            {
+              "_type": "UMLAction",
+              "_id": "AAAAAAf4fabfac567c483dae",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "name": "Generate Formatted Answer & PDF Material Download"
+            },
+            {
+              "_type": "UMLActivityFinalNode",
+              "_id": "AAAAAAb0c0eb598e89419e95",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "name": "Final State"
+            }
+          ],
+          "edges": [
+            {
+              "_type": "UMLControlFlow",
+              "_id": "AAAAAA2dfd45c4f8ae499a89",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "source": {
+                "$ref": "AAAAAAd92782287a5b47ecb5"
+              },
+              "target": {
+                "$ref": "AAAAAAa0739a4eb6af449d8a"
+              }
+            },
+            {
+              "_type": "UMLControlFlow",
+              "_id": "AAAAAA3bf381fa03e745a4a1",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "source": {
+                "$ref": "AAAAAAa0739a4eb6af449d8a"
+              },
+              "target": {
+                "$ref": "AAAAAA5b1ca086d45140a181"
+              }
+            },
+            {
+              "_type": "UMLControlFlow",
+              "_id": "AAAAAAc7295e1adabc434a90",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "source": {
+                "$ref": "AAAAAA5b1ca086d45140a181"
+              },
+              "target": {
+                "$ref": "AAAAAA72d8608b2f20482781"
+              }
+            },
+            {
+              "_type": "UMLControlFlow",
+              "_id": "AAAAAAe53b9395d51f486fb4",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "source": {
+                "$ref": "AAAAAA72d8608b2f20482781"
+              },
+              "target": {
+                "$ref": "AAAAAA59c0d980bd5441229e"
+              }
+            },
+            {
+              "_type": "UMLControlFlow",
+              "_id": "AAAAAA8a39941237074790b6",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "source": {
+                "$ref": "AAAAAA59c0d980bd5441229e"
+              },
+              "target": {
+                "$ref": "AAAAAAcfe4d1325ef44279b7"
+              }
+            },
+            {
+              "_type": "UMLControlFlow",
+              "_id": "AAAAAAc5ae8444e2854e4bb1",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "source": {
+                "$ref": "AAAAAAcfe4d1325ef44279b7"
+              },
+              "target": {
+                "$ref": "AAAAAA703618387c654b31b8"
+              }
+            },
+            {
+              "_type": "UMLControlFlow",
+              "_id": "AAAAAA3529410cfc9e4625a9",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "source": {
+                "$ref": "AAAAAA703618387c654b31b8"
+              },
+              "target": {
+                "$ref": "AAAAAA0e5396c266574c36a4"
+              }
+            },
+            {
+              "_type": "UMLControlFlow",
+              "_id": "AAAAAA4d4767f66db0414a90",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "source": {
+                "$ref": "AAAAAA0e5396c266574c36a4"
+              },
+              "target": {
+                "$ref": "AAAAAA85ee26c86e384f37ac"
+              }
+            },
+            {
+              "_type": "UMLControlFlow",
+              "_id": "AAAAAA3174d9dcca2d4e23a8",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "source": {
+                "$ref": "AAAAAA85ee26c86e384f37ac"
+              },
+              "target": {
+                "$ref": "AAAAAA457b4927e9bc49ea91"
+              }
+            },
+            {
+              "_type": "UMLControlFlow",
+              "_id": "AAAAAA5393bad34d1a426e83",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "source": {
+                "$ref": "AAAAAA457b4927e9bc49ea91"
+              },
+              "target": {
+                "$ref": "AAAAAAf4fabfac567c483dae"
+              }
+            },
+            {
+              "_type": "UMLControlFlow",
+              "_id": "AAAAAA0c940adfacb8423db3",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "source": {
+                "$ref": "AAAAAAf4fabfac567c483dae"
+              },
+              "target": {
+                "$ref": "AAAAAAb0c0eb598e89419e95"
+              }
+            }
+          ],
+          "ownedElements": [
+            {
+              "_type": "UMLActivityDiagram",
+              "_id": "AAAAAAa3f1e2cf197b4b6e87",
+              "_parent": {
+                "$ref": "AAAAAAf077c0ca40504b238d"
+              },
+              "name": "Activity Diagram (Workflow Pipeline)",
+              "ownedViews": [
+                {
+                  "_type": "UMLControlNodeView",
+                  "_id": "AAAAAA02209a89ccec459ca1",
+                  "_parent": {
+                    "$ref": "AAAAAAa3f1e2cf197b4b6e87"
+                  },
+                  "model": {
+                    "$ref": "AAAAAAd92782287a5b47ecb5"
+                  },
+                  "left": 280,
+                  "top": 40,
+                  "width": 30,
+                  "height": 30
+                },
+                {
+                  "_type": "UMLActionView",
+                  "_id": "AAAAAA62d205998e8f4b5b8d",
+                  "_parent": {
+                    "$ref": "AAAAAAa3f1e2cf197b4b6e87"
+                  },
+                  "model": {
+                    "$ref": "AAAAAAa0739a4eb6af449d8a"
+                  },
+                  "left": 50,
+                  "top": 100,
+                  "width": 500,
+                  "height": 44
+                },
+                {
+                  "_type": "UMLActionView",
+                  "_id": "AAAAAA9770c63e5f1740649c",
+                  "_parent": {
+                    "$ref": "AAAAAAa3f1e2cf197b4b6e87"
+                  },
+                  "model": {
+                    "$ref": "AAAAAA5b1ca086d45140a181"
+                  },
+                  "left": 50,
+                  "top": 175,
+                  "width": 500,
+                  "height": 44
+                },
+                {
+                  "_type": "UMLActionView",
+                  "_id": "AAAAAA34a4f2a6133749128b",
+                  "_parent": {
+                    "$ref": "AAAAAAa3f1e2cf197b4b6e87"
+                  },
+                  "model": {
+                    "$ref": "AAAAAA72d8608b2f20482781"
+                  },
+                  "left": 50,
+                  "top": 250,
+                  "width": 500,
+                  "height": 44
+                },
+                {
+                  "_type": "UMLActionView",
+                  "_id": "AAAAAA2cf776030f2449b986",
+                  "_parent": {
+                    "$ref": "AAAAAAa3f1e2cf197b4b6e87"
+                  },
+                  "model": {
+                    "$ref": "AAAAAA59c0d980bd5441229e"
+                  },
+                  "left": 50,
+                  "top": 325,
+                  "width": 500,
+                  "height": 44
+                },
+                {
+                  "_type": "UMLActionView",
+                  "_id": "AAAAAA5faf1aec060e4b5d8b",
+                  "_parent": {
+                    "$ref": "AAAAAAa3f1e2cf197b4b6e87"
+                  },
+                  "model": {
+                    "$ref": "AAAAAAcfe4d1325ef44279b7"
+                  },
+                  "left": 50,
+                  "top": 400,
+                  "width": 500,
+                  "height": 44
+                },
+                {
+                  "_type": "UMLActionView",
+                  "_id": "AAAAAA771692263e7344d8bf",
+                  "_parent": {
+                    "$ref": "AAAAAAa3f1e2cf197b4b6e87"
+                  },
+                  "model": {
+                    "$ref": "AAAAAA703618387c654b31b8"
+                  },
+                  "left": 50,
+                  "top": 475,
+                  "width": 500,
+                  "height": 44
+                },
+                {
+                  "_type": "UMLActionView",
+                  "_id": "AAAAAAf3d930edd59149a6a1",
+                  "_parent": {
+                    "$ref": "AAAAAAa3f1e2cf197b4b6e87"
+                  },
+                  "model": {
+                    "$ref": "AAAAAA0e5396c266574c36a4"
+                  },
+                  "left": 50,
+                  "top": 550,
+                  "width": 500,
+                  "height": 44
+                },
+                {
+                  "_type": "UMLActionView",
+                  "_id": "AAAAAA252d428971f149fd9c",
+                  "_parent": {
+                    "$ref": "AAAAAAa3f1e2cf197b4b6e87"
+                  },
+                  "model": {
+                    "$ref": "AAAAAA85ee26c86e384f37ac"
+                  },
+                  "left": 50,
+                  "top": 625,
+                  "width": 500,
+                  "height": 44
+                },
+                {
+                  "_type": "UMLActionView",
+                  "_id": "AAAAAAfd07168ef3e2499383",
+                  "_parent": {
+                    "$ref": "AAAAAAa3f1e2cf197b4b6e87"
+                  },
+                  "model": {
+                    "$ref": "AAAAAA457b4927e9bc49ea91"
+                  },
+                  "left": 50,
+                  "top": 700,
+                  "width": 500,
+                  "height": 44
+                },
+                {
+                  "_type": "UMLActionView",
+                  "_id": "AAAAAAe7ab15e878a2468c9d",
+                  "_parent": {
+                    "$ref": "AAAAAAa3f1e2cf197b4b6e87"
+                  },
+                  "model": {
+                    "$ref": "AAAAAAf4fabfac567c483dae"
+                  },
+                  "left": 50,
+                  "top": 775,
+                  "width": 500,
+                  "height": 44
+                },
+                {
+                  "_type": "UMLControlNodeView",
+                  "_id": "AAAAAAdf48186d09d044479b",
+                  "_parent": {
+                    "$ref": "AAAAAAa3f1e2cf197b4b6e87"
+                  },
+                  "model": {
+                    "$ref": "AAAAAAb0c0eb598e89419e95"
+                  },
+                  "left": 280,
+                  "top": 860,
+                  "width": 32,
+                  "height": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "UMLCollaboration",
+          "_id": "AAAAAA30f14ca679c24906a2",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "Interactions",
+          "ownedElements": [
+            {
+              "_type": "UMLInteraction",
+              "_id": "AAAAAA3c5f4253d0e149239f",
+              "_parent": {
+                "$ref": "AAAAAA30f14ca679c24906a2"
+              },
+              "name": "Campus Query Pipeline Interaction",
+              "lifelines": [
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "AAAAAAd8f286dc3f4a438ca3",
+                  "_parent": {
+                    "$ref": "AAAAAA3c5f4253d0e149239f"
+                  },
+                  "name": "Student"
+                },
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "AAAAAA886378d6f4a249f59d",
+                  "_parent": {
+                    "$ref": "AAAAAA3c5f4253d0e149239f"
+                  },
+                  "name": "Web UI"
+                },
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "AAAAAA2867b8098ae3421298",
+                  "_parent": {
+                    "$ref": "AAAAAA3c5f4253d0e149239f"
+                  },
+                  "name": "NLP Processor"
+                },
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "AAAAAAa6754b49d22640698c",
+                  "_parent": {
+                    "$ref": "AAAAAA3c5f4253d0e149239f"
+                  },
+                  "name": "KG Engine"
+                },
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "AAAAAAfff464e3973840128f",
+                  "_parent": {
+                    "$ref": "AAAAAA3c5f4253d0e149239f"
+                  },
+                  "name": "Neo4j Service"
+                },
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "AAAAAA655a4702171e466782",
+                  "_parent": {
+                    "$ref": "AAAAAA3c5f4253d0e149239f"
+                  },
+                  "name": "Database"
+                }
+              ],
+              "messages": [
+                {
+                  "_type": "UMLMessage",
+                  "_id": "AAAAAAac44d4cd20304283ae",
+                  "_parent": {
+                    "$ref": "AAAAAA3c5f4253d0e149239f"
+                  },
+                  "name": "Input natural language campus query",
+                  "source": {
+                    "$ref": "AAAAAAd8f286dc3f4a438ca3"
+                  },
+                  "target": {
+                    "$ref": "AAAAAA886378d6f4a249f59d"
+                  }
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "AAAAAAd68cbc093c7b4c4583",
+                  "_parent": {
+                    "$ref": "AAAAAA3c5f4253d0e149239f"
+                  },
+                  "name": "Send input query and context",
+                  "source": {
+                    "$ref": "AAAAAA886378d6f4a249f59d"
+                  },
+                  "target": {
+                    "$ref": "AAAAAA2867b8098ae3421298"
+                  }
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "AAAAAA27d67202a6924fc0b8",
+                  "_parent": {
+                    "$ref": "AAAAAA3c5f4253d0e149239f"
+                  },
+                  "name": "Classify intent & extract entities",
+                  "source": {
+                    "$ref": "AAAAAA2867b8098ae3421298"
+                  },
+                  "target": {
+                    "$ref": "AAAAAA2867b8098ae3421298"
+                  }
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "AAAAAAafb1aa209ae84094a1",
+                  "_parent": {
+                    "$ref": "AAAAAA3c5f4253d0e149239f"
+                  },
+                  "name": "Return resolved intent & entities",
+                  "source": {
+                    "$ref": "AAAAAA2867b8098ae3421298"
+                  },
+                  "target": {
+                    "$ref": "AAAAAA886378d6f4a249f59d"
+                  }
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "AAAAAA0aa359d044834a7b89",
+                  "_parent": {
+                    "$ref": "AAAAAA3c5f4253d0e149239f"
+                  },
+                  "name": "Query knowledge graph with entities",
+                  "source": {
+                    "$ref": "AAAAAA886378d6f4a249f59d"
+                  },
+                  "target": {
+                    "$ref": "AAAAAAa6754b49d22640698c"
+                  }
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "AAAAAA38c28fa123a84eaaba",
+                  "_parent": {
+                    "$ref": "AAAAAA3c5f4253d0e149239f"
+                  },
+                  "name": "Traverse NetworkX DiGraph paths",
+                  "source": {
+                    "$ref": "AAAAAAa6754b49d22640698c"
+                  },
+                  "target": {
+                    "$ref": "AAAAAAa6754b49d22640698c"
+                  }
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "AAAAAAde84b7c948be441ab7",
+                  "_parent": {
+                    "$ref": "AAAAAA3c5f4253d0e149239f"
+                  },
+                  "name": "Fetch graph properties & relationships",
+                  "source": {
+                    "$ref": "AAAAAAa6754b49d22640698c"
+                  },
+                  "target": {
+                    "$ref": "AAAAAAfff464e3973840128f"
+                  }
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "AAAAAA840c2851662a43b18e",
+                  "_parent": {
+                    "$ref": "AAAAAA3c5f4253d0e149239f"
+                  },
+                  "name": "Return matched subgraphs & facts",
+                  "source": {
+                    "$ref": "AAAAAAfff464e3973840128f"
+                  },
+                  "target": {
+                    "$ref": "AAAAAA886378d6f4a249f59d"
+                  }
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "AAAAAAbee306f06ab74d278d",
+                  "_parent": {
+                    "$ref": "AAAAAA3c5f4253d0e149239f"
+                  },
+                  "name": "Save conversation record & latency",
+                  "source": {
+                    "$ref": "AAAAAA886378d6f4a249f59d"
+                  },
+                  "target": {
+                    "$ref": "AAAAAA655a4702171e466782"
+                  }
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "AAAAAA95d52a5e08d24c8693",
+                  "_parent": {
+                    "$ref": "AAAAAA3c5f4253d0e149239f"
+                  },
+                  "name": "Acknowledge record stored",
+                  "source": {
+                    "$ref": "AAAAAA655a4702171e466782"
+                  },
+                  "target": {
+                    "$ref": "AAAAAA886378d6f4a249f59d"
+                  }
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "AAAAAA8b524fa8cdf04902b9",
+                  "_parent": {
+                    "$ref": "AAAAAA3c5f4253d0e149239f"
+                  },
+                  "name": "Display verified answer and interactive graph",
+                  "source": {
+                    "$ref": "AAAAAA886378d6f4a249f59d"
+                  },
+                  "target": {
+                    "$ref": "AAAAAAd8f286dc3f4a438ca3"
+                  }
+                }
+              ],
+              "ownedElements": [
+                {
+                  "_type": "UMLSequenceDiagram",
+                  "_id": "AAAAAAb21cab594b6a44e6bf",
+                  "_parent": {
+                    "$ref": "AAAAAA3c5f4253d0e149239f"
+                  },
+                  "name": "Sequence Diagram",
+                  "ownedViews": [
+                    {
+                      "_type": "UMLLifelineView",
+                      "_id": "AAAAAAef5136f3847e4ac887",
+                      "_parent": {
+                        "$ref": "AAAAAAb21cab594b6a44e6bf"
+                      },
+                      "model": {
+                        "$ref": "AAAAAAd8f286dc3f4a438ca3"
+                      },
+                      "left": 60,
+                      "top": 50,
+                      "width": 170,
+                      "height": 760
+                    },
+                    {
+                      "_type": "UMLLifelineView",
+                      "_id": "AAAAAA6ca7be0649534767b1",
+                      "_parent": {
+                        "$ref": "AAAAAAb21cab594b6a44e6bf"
+                      },
+                      "model": {
+                        "$ref": "AAAAAA886378d6f4a249f59d"
+                      },
+                      "left": 250,
+                      "top": 50,
+                      "width": 170,
+                      "height": 760
+                    },
+                    {
+                      "_type": "UMLLifelineView",
+                      "_id": "AAAAAAe1a3c9ac46d145ffbb",
+                      "_parent": {
+                        "$ref": "AAAAAAb21cab594b6a44e6bf"
+                      },
+                      "model": {
+                        "$ref": "AAAAAA2867b8098ae3421298"
+                      },
+                      "left": 440,
+                      "top": 50,
+                      "width": 170,
+                      "height": 760
+                    },
+                    {
+                      "_type": "UMLLifelineView",
+                      "_id": "AAAAAA5d91d5a7ab5c4d3f95",
+                      "_parent": {
+                        "$ref": "AAAAAAb21cab594b6a44e6bf"
+                      },
+                      "model": {
+                        "$ref": "AAAAAAa6754b49d22640698c"
+                      },
+                      "left": 630,
+                      "top": 50,
+                      "width": 170,
+                      "height": 760
+                    },
+                    {
+                      "_type": "UMLLifelineView",
+                      "_id": "AAAAAA484e9f0038a743c3a5",
+                      "_parent": {
+                        "$ref": "AAAAAAb21cab594b6a44e6bf"
+                      },
+                      "model": {
+                        "$ref": "AAAAAAfff464e3973840128f"
+                      },
+                      "left": 820,
+                      "top": 50,
+                      "width": 170,
+                      "height": 760
+                    },
+                    {
+                      "_type": "UMLLifelineView",
+                      "_id": "AAAAAA20be72f2589f46dcbf",
+                      "_parent": {
+                        "$ref": "AAAAAAb21cab594b6a44e6bf"
+                      },
+                      "model": {
+                        "$ref": "AAAAAA655a4702171e466782"
+                      },
+                      "left": 1010,
+                      "top": 50,
+                      "width": 170,
+                      "height": 760
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "UMLDeploymentDiagram",
+          "_id": "AAAAAA058dca6623d145fe91",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "Deployment Diagram",
+          "ownedViews": [
+            {
+              "_type": "UMLNodeView",
+              "_id": "AAAAAA6e590528587941d985",
+              "_parent": {
+                "$ref": "AAAAAA058dca6623d145fe91"
+              },
+              "model": {
+                "$ref": "AAAAAA4c1ea08d91074aceb4"
+              },
+              "left": 150,
+              "top": 50,
+              "width": 420,
+              "height": 130
+            },
+            {
+              "_type": "UMLNodeView",
+              "_id": "AAAAAA601f198da0a342c981",
+              "_parent": {
+                "$ref": "AAAAAA058dca6623d145fe91"
+              },
+              "model": {
+                "$ref": "AAAAAA5c6e020287514e4a82"
+              },
+              "left": 50,
+              "top": 240,
+              "width": 560,
+              "height": 200
+            },
+            {
+              "_type": "UMLNodeView",
+              "_id": "AAAAAAe4b7169b0b8b4fa1b7",
+              "_parent": {
+                "$ref": "AAAAAA058dca6623d145fe91"
+              },
+              "model": {
+                "$ref": "AAAAAAeab9abf13c3f4683b7"
+              },
+              "left": 660,
+              "top": 240,
+              "width": 480,
+              "height": 200
+            }
+          ]
+        },
+        {
+          "_type": "UMLPackageDiagram",
+          "_id": "AAAAAA57af17c824434bd18c",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "System Architecture (4-Tier Layered)",
+          "ownedViews": [
+            {
+              "_type": "UMLPackageView",
+              "_id": "AAAAAAacaee27b245740da97",
+              "_parent": {
+                "$ref": "AAAAAA57af17c824434bd18c"
+              },
+              "model": {
+                "$ref": "AAAAAAcbeb501509ca45e486"
+              },
+              "left": 80,
+              "top": 50,
+              "width": 680,
+              "height": 115
+            },
+            {
+              "_type": "UMLPackageView",
+              "_id": "AAAAAA853eb9474f7b448f89",
+              "_parent": {
+                "$ref": "AAAAAA57af17c824434bd18c"
+              },
+              "model": {
+                "$ref": "AAAAAA74025b0ee3f64c92b5"
+              },
+              "left": 80,
+              "top": 205,
+              "width": 680,
+              "height": 115
+            },
+            {
+              "_type": "UMLPackageView",
+              "_id": "AAAAAA0aa0397abb794f3387",
+              "_parent": {
+                "$ref": "AAAAAA57af17c824434bd18c"
+              },
+              "model": {
+                "$ref": "AAAAAAefec19306da34e3bae"
+              },
+              "left": 80,
+              "top": 360,
+              "width": 680,
+              "height": 115
+            },
+            {
+              "_type": "UMLPackageView",
+              "_id": "AAAAAA021efbb2cba24af688",
+              "_parent": {
+                "$ref": "AAAAAA57af17c824434bd18c"
+              },
+              "model": {
+                "$ref": "AAAAAA7817428a72d54dd180"
+              },
+              "left": 80,
+              "top": 515,
+              "width": 680,
+              "height": 115
+            }
+          ]
+        },
+        {
+          "_type": "UMLActor",
+          "_id": "AAAAAAbc6d73f8c80c455ea4",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "Student / Campus User"
+        },
+        {
+          "_type": "UMLActor",
+          "_id": "AAAAAAa68296fd51e746bdab",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "College Administrator"
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAAA0b9ae49b627045e69b",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "StudentUser",
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA1dafbe881d204fa299",
+              "_parent": {
+                "$ref": "AAAAAA0b9ae49b627045e69b"
+              },
+              "name": "student_id",
+              "type": "String",
+              "visibility": "private"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAAafc9aaee5f2c42f1b0",
+              "_parent": {
+                "$ref": "AAAAAA0b9ae49b627045e69b"
+              },
+              "name": "department",
+              "type": "String",
+              "visibility": "private"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA695b9e8d0c8e49aea2",
+              "_parent": {
+                "$ref": "AAAAAA0b9ae49b627045e69b"
+              },
+              "name": "current_semester",
+              "type": "int",
+              "visibility": "private"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA0e5e8a58604045979c",
+              "_parent": {
+                "$ref": "AAAAAA0b9ae49b627045e69b"
+              },
+              "name": "session_token",
+              "type": "String",
+              "visibility": "private"
+            }
+          ],
+          "operations": [
+            {
+              "_type": "UMLOperation",
+              "_id": "AAAAAA898eb0ffa8ad4aeaa3",
+              "_parent": {
+                "$ref": "AAAAAA0b9ae49b627045e69b"
+              },
+              "name": "input_natural_language_query(): String",
+              "visibility": "public"
+            },
+            {
+              "_type": "UMLOperation",
+              "_id": "AAAAAAe628429485e748a1ab",
+              "_parent": {
+                "$ref": "AAAAAA0b9ae49b627045e69b"
+              },
+              "name": "explore_interactive_graph(): GraphView",
+              "visibility": "public"
+            },
+            {
+              "_type": "UMLOperation",
+              "_id": "AAAAAA7128f70d7ff4430fb9",
+              "_parent": {
+                "$ref": "AAAAAA0b9ae49b627045e69b"
+              },
+              "name": "download_curriculum_syllabus(): File",
+              "visibility": "public"
+            },
+            {
+              "_type": "UMLOperation",
+              "_id": "AAAAAA688516440d3542cebe",
+              "_parent": {
+                "$ref": "AAAAAA0b9ae49b627045e69b"
+              },
+              "name": "submit_interaction_feedback(): void",
+              "visibility": "public"
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "AAAAAA5aae05f54372466da8",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "CollegeAdministrator",
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA6b152ce082de490ba1",
+              "_parent": {
+                "$ref": "AAAAAA5aae05f54372466da8"
+              },
+              "name": "admin_id",
+              "type": "String",
+              "visibility": "private"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAA4d584ae9d36b43e7b2",
+              "_parent": {
+                "$ref": "AAAAAA5aae05f54372466da8"
+              },
+              "name": "role_type",
+              "type": "String",
+              "visibility": "private"
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "AAAAAAd7635cc1e9c840ca89",
+              "_parent": {
+                "$ref": "AAAAAA5aae05f54372466da8"
+              },
+              "name": "privilege_zone",
+              "type": "String",
+              "visibility": "private"
+            }
+          ],
+          "operations": [
+            {
+              "_type": "UMLOperation",
+              "_id": "AAAAAAe6097a6717a345c880",
+              "_parent": {
+                "$ref": "AAAAAA5aae05f54372466da8"
+              },
+              "name": "verify_kg_entities(): void",
+              "visibility": "public"
+            },
+            {
+              "_type": "UMLOperation",
+              "_id": "AAAAAA92371a47c7ce481f8f",
+              "_parent": {
+                "$ref": "AAAAAA5aae05f54372466da8"
+              },
+              "name": "review_nlp_intent_mapping(): void",
+              "visibility": "public"
+            },
+            {
+              "_type": "UMLOperation",
+              "_id": "AAAAAAa93d663d39ff42f28a",
+              "_parent": {
+                "$ref": "AAAAAA5aae05f54372466da8"
+              },
+              "name": "calculate_tuition_fee_structure(): void",
+              "visibility": "public"
+            },
+            {
+              "_type": "UMLOperation",
+              "_id": "AAAAAAf5b21116711346b7a9",
+              "_parent": {
+                "$ref": "AAAAAA5aae05f54372466da8"
+              },
+              "name": "download_audit_latency_report(): void",
+              "visibility": "public"
+            }
+          ]
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "AAAAAA27fd03c7116c4c8382",
+          "_parent": {
+            "$ref": "AAAAAA0b9ae49b627045e69b"
+          },
+          "name": "submits query for knowledge graph resolution",
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "AAAAAA5d89d99d4f0047e692",
+            "_parent": {
+              "$ref": "AAAAAA27fd03c7116c4c8382"
+            },
+            "reference": {
+              "$ref": "AAAAAA0b9ae49b627045e69b"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "AAAAAAdc86402a9841499685",
+            "_parent": {
+              "$ref": "AAAAAA27fd03c7116c4c8382"
+            },
+            "reference": {
+              "$ref": "AAAAAA5aae05f54372466da8"
+            },
+            "navigable": true
+          }
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAAd2eac5e677ab4c1bb3",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "Generate & Download Syllabus / Material PDF"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAA2cff849426f84a099f",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "Calculate Semester Fees & Scholarship"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAA6c97a4de196f4a1099",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "Retrieve Faculty Profile, Cabin & Timetable"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAA6eb9e69b009d49c296",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "Query Campus Knowledge Graph"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAA39820ae4633b40229c",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "Extract Entities & Dialogue Context"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAAfe39a451a0a240f7ae",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "Classify Query Intent"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAA4c1f3494520b4de1ba",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "Input Natural Language Campus Query"
+        },
+        {
+          "_type": "UMLUseCase",
+          "_id": "AAAAAAd047f8a99b8d4770a1",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "View Interactive Graph & Campus Map"
+        },
+        {
+          "_type": "UMLInclude",
+          "_id": "AAAAAAd878011b2a014ee688",
+          "_parent": {
+            "$ref": "AAAAAAd047f8a99b8d4770a1"
+          },
+          "source": {
+            "$ref": "AAAAAAd047f8a99b8d4770a1"
+          },
+          "target": {
+            "$ref": "AAAAAA4c1f3494520b4de1ba"
+          }
+        },
+        {
+          "_type": "UMLInclude",
+          "_id": "AAAAAA7aaca562c2be4352ae",
+          "_parent": {
+            "$ref": "AAAAAA4c1f3494520b4de1ba"
+          },
+          "source": {
+            "$ref": "AAAAAA4c1f3494520b4de1ba"
+          },
+          "target": {
+            "$ref": "AAAAAAfe39a451a0a240f7ae"
+          }
+        },
+        {
+          "_type": "UMLInclude",
+          "_id": "AAAAAAadfeb91f8b09486bb9",
+          "_parent": {
+            "$ref": "AAAAAAfe39a451a0a240f7ae"
+          },
+          "source": {
+            "$ref": "AAAAAAfe39a451a0a240f7ae"
+          },
+          "target": {
+            "$ref": "AAAAAA39820ae4633b40229c"
+          }
+        },
+        {
+          "_type": "UMLInclude",
+          "_id": "AAAAAAc7e41a30ca7d403fbd",
+          "_parent": {
+            "$ref": "AAAAAA39820ae4633b40229c"
+          },
+          "source": {
+            "$ref": "AAAAAA39820ae4633b40229c"
+          },
+          "target": {
+            "$ref": "AAAAAA6eb9e69b009d49c296"
+          }
+        },
+        {
+          "_type": "UMLInclude",
+          "_id": "AAAAAAc452ad4fdcd8496c90",
+          "_parent": {
+            "$ref": "AAAAAA6eb9e69b009d49c296"
+          },
+          "source": {
+            "$ref": "AAAAAA6eb9e69b009d49c296"
+          },
+          "target": {
+            "$ref": "AAAAAA6c97a4de196f4a1099"
+          }
+        },
+        {
+          "_type": "UMLInclude",
+          "_id": "AAAAAA606500d2e48548d1bf",
+          "_parent": {
+            "$ref": "AAAAAA6c97a4de196f4a1099"
+          },
+          "source": {
+            "$ref": "AAAAAA6c97a4de196f4a1099"
+          },
+          "target": {
+            "$ref": "AAAAAA2cff849426f84a099f"
+          }
+        },
+        {
+          "_type": "UMLInclude",
+          "_id": "AAAAAAd9b55921a84848b0ab",
+          "_parent": {
+            "$ref": "AAAAAA2cff849426f84a099f"
+          },
+          "source": {
+            "$ref": "AAAAAA2cff849426f84a099f"
+          },
+          "target": {
+            "$ref": "AAAAAAd2eac5e677ab4c1bb3"
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "AAAAAAd65087ead0644304be",
+          "_parent": {
+            "$ref": "AAAAAAbc6d73f8c80c455ea4"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "AAAAAAa0fcf9f9142144d7b2",
+            "_parent": {
+              "$ref": "AAAAAAd65087ead0644304be"
+            },
+            "reference": {
+              "$ref": "AAAAAAbc6d73f8c80c455ea4"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "AAAAAAb2f1e08390af4b1b9a",
+            "_parent": {
+              "$ref": "AAAAAAd65087ead0644304be"
+            },
+            "reference": {
+              "$ref": "AAAAAA4c1f3494520b4de1ba"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "AAAAAAd92c318cdfe84487b7",
+          "_parent": {
+            "$ref": "AAAAAAbc6d73f8c80c455ea4"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "AAAAAA5421d71b780b446f9b",
+            "_parent": {
+              "$ref": "AAAAAAd92c318cdfe84487b7"
+            },
+            "reference": {
+              "$ref": "AAAAAAbc6d73f8c80c455ea4"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "AAAAAA379ada3d463649be88",
+            "_parent": {
+              "$ref": "AAAAAAd92c318cdfe84487b7"
+            },
+            "reference": {
+              "$ref": "AAAAAAd047f8a99b8d4770a1"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "AAAAAA2366b951c353411ea9",
+          "_parent": {
+            "$ref": "AAAAAAa68296fd51e746bdab"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "AAAAAA09e3a329803045a4a5",
+            "_parent": {
+              "$ref": "AAAAAA2366b951c353411ea9"
+            },
+            "reference": {
+              "$ref": "AAAAAAa68296fd51e746bdab"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "AAAAAA940f48efd77e41dfba",
+            "_parent": {
+              "$ref": "AAAAAA2366b951c353411ea9"
+            },
+            "reference": {
+              "$ref": "AAAAAAd2eac5e677ab4c1bb3"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "AAAAAA64a038def2e74ac3b4",
+          "_parent": {
+            "$ref": "AAAAAAa68296fd51e746bdab"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "AAAAAA6021d0f453df42b18a",
+            "_parent": {
+              "$ref": "AAAAAA64a038def2e74ac3b4"
+            },
+            "reference": {
+              "$ref": "AAAAAAa68296fd51e746bdab"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "AAAAAAfb0dc495026e4dbdb7",
+            "_parent": {
+              "$ref": "AAAAAA64a038def2e74ac3b4"
+            },
+            "reference": {
+              "$ref": "AAAAAA2cff849426f84a099f"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "AAAAAA1f49f10f07724c5cb4",
+          "_parent": {
+            "$ref": "AAAAAAa68296fd51e746bdab"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "AAAAAA96933b91c21b4b92a0",
+            "_parent": {
+              "$ref": "AAAAAA1f49f10f07724c5cb4"
+            },
+            "reference": {
+              "$ref": "AAAAAAa68296fd51e746bdab"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "AAAAAA29d342266c4f4b6fb5",
+            "_parent": {
+              "$ref": "AAAAAA1f49f10f07724c5cb4"
+            },
+            "reference": {
+              "$ref": "AAAAAA6c97a4de196f4a1099"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "AAAAAA7a55a878abfd499786",
+          "_parent": {
+            "$ref": "AAAAAAa68296fd51e746bdab"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "AAAAAA570bb5b4c8c74de9bc",
+            "_parent": {
+              "$ref": "AAAAAA7a55a878abfd499786"
+            },
+            "reference": {
+              "$ref": "AAAAAAa68296fd51e746bdab"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "AAAAAA55193ca9699245bab6",
+            "_parent": {
+              "$ref": "AAAAAA7a55a878abfd499786"
+            },
+            "reference": {
+              "$ref": "AAAAAA6eb9e69b009d49c296"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "AAAAAAb7851fed4b664164bc",
+          "_parent": {
+            "$ref": "AAAAAAa68296fd51e746bdab"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "AAAAAA1641511a2846457d99",
+            "_parent": {
+              "$ref": "AAAAAAb7851fed4b664164bc"
+            },
+            "reference": {
+              "$ref": "AAAAAAa68296fd51e746bdab"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "AAAAAAc4c46286e53e45788a",
+            "_parent": {
+              "$ref": "AAAAAAb7851fed4b664164bc"
+            },
+            "reference": {
+              "$ref": "AAAAAA39820ae4633b40229c"
+            }
+          }
+        },
+        {
+          "_type": "UMLAssociation",
+          "_id": "AAAAAA1f78d60234a94c18bc",
+          "_parent": {
+            "$ref": "AAAAAAa68296fd51e746bdab"
+          },
+          "end1": {
+            "_type": "UMLAssociationEnd",
+            "_id": "AAAAAA1817fde89b624ca8a1",
+            "_parent": {
+              "$ref": "AAAAAA1f78d60234a94c18bc"
+            },
+            "reference": {
+              "$ref": "AAAAAAa68296fd51e746bdab"
+            }
+          },
+          "end2": {
+            "_type": "UMLAssociationEnd",
+            "_id": "AAAAAA15461001460f45f4bf",
+            "_parent": {
+              "$ref": "AAAAAA1f78d60234a94c18bc"
+            },
+            "reference": {
+              "$ref": "AAAAAAd047f8a99b8d4770a1"
+            }
+          }
+        },
+        {
+          "_type": "UMLNode",
+          "_id": "AAAAAA4c1ea08d91074aceb4",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "Student Client Device"
+        },
+        {
+          "_type": "UMLNode",
+          "_id": "AAAAAA5c6e020287514e4a82",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "AI Processing Server"
+        },
+        {
+          "_type": "UMLNode",
+          "_id": "AAAAAAeab9abf13c3f4683b7",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "Database & Knowledge Storage Server"
+        },
+        {
+          "_type": "UMLPackage",
+          "_id": "AAAAAAcbeb501509ca45e486",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "Presentation Layer",
+          "documentation": "HTML5/CSS3 Glassmorphic UI\nJinja2 Templates\nVis.js Force-Directed Graph UI"
+        },
+        {
+          "_type": "UMLPackage",
+          "_id": "AAAAAA74025b0ee3f64c92b5",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "Application & Security Layer",
+          "documentation": "Flask 3.1.1 Modular Blueprints\nFlask-Login Session Auth | Role-Based Access Control RBAC\nFlask-WTF CSRF Protection | Flask-Limiter Rate Throttling\nPBKDF2-SHA256 Password Hash"
+        },
+        {
+          "_type": "UMLPackage",
+          "_id": "AAAAAAefec19306da34e3bae",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "NLP & Intent Routing Layer",
+          "documentation": "Deterministic Keyword-Priority Matching\nScikit-learn TF-IDF Vectorizer & Cosine Similarity\nRegex Entity Extraction & difflib Fuzzy String Matching\nMulti-Turn Dialogue State Tracking"
+        },
+        {
+          "_type": "UMLPackage",
+          "_id": "AAAAAA7817428a72d54dd180",
+          "_parent": {
+            "$ref": "AAAAAAc3d1e378d67b4a9ea1"
+          },
+          "name": "Knowledge Graph & Persistence Layer",
+          "documentation": "In-Memory Engine: NetworkX 3.4.2 DiGraph Traversal\nCloud Graph DB: Neo4j Cloud Aura Cypher Engine\nRelational Storage: SQLite & PostgreSQL via Flask-SQLAlchemy\nFormal Ontology Validation: 24+ Types, 30+ Edges"
+        }
+      ]
+    }
+  ]
+}

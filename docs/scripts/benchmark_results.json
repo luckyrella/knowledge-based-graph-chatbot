@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-11-08 22:23:12",
+  "graph_statistics": {
+    "node_count": 538,
+    "edge_count": 1062,
+    "process_ram_mb": 0.36
+  },
+  "dynamic_sync": {
+    "avg_rebuild_ms": 4.93
+  },
+  "nlp_performance": {
+    "accuracy_percent": 95.65,
+    "avg_latency_ms": 0.398,
+    "throughput_qps": 2514.2
+  },
+  "graph_traversal": {
+    "mean_traversal_ms": 0.061
+  },
+  "end_to_end_http": {
+    "avg_latency_ms": 11.39,
+    "p95_latency_ms": 23.56,
+    "sub_150ms_validated": true
+  }
+}

@@ -1,0 +1,134 @@
+[
+  {
+    "id": "q01",
+    "category": "fees",
+    "query": "How much tuition do B.Tech students pay per year for convener and management seats?",
+    "relevant_ids": ["kg:fees"]
+  },
+  {
+    "id": "q02",
+    "category": "admissions",
+    "query": "What entrance exam and eligibility criteria are required for admission?",
+    "relevant_ids": ["kg:admissions"]
+  },
+  {
+    "id": "q03",
+    "category": "placements",
+    "query": "What is the highest salary package and placement statistics?",
+    "relevant_ids": ["kg:placements"]
+  },
+  {
+    "id": "q04",
+    "category": "hod",
+    "query": "Who is the head of the Artificial Intelligence and Machine Learning department?",
+    "relevant_ids": ["kg:hod_cse_aiml", "kg:dept_cse_aiml"]
+  },
+  {
+    "id": "q05",
+    "category": "hod",
+    "query": "Who leads the Computer Science and Engineering department?",
+    "relevant_ids": ["kg:hod_cse", "kg:dept_cse"]
+  },
+  {
+    "id": "q06",
+    "category": "department",
+    "query": "Tell me about the Data Science engineering branch and its intake",
+    "relevant_ids": ["kg:dept_cse_ds"]
+  },
+  {
+    "id": "q07",
+    "category": "department",
+    "query": "Information about Cyber Security department",
+    "relevant_ids": ["kg:dept_cse_cs"]
+  },
+  {
+    "id": "q08",
+    "category": "department",
+    "query": "Details of Electronics and Communication Engineering department",
+    "relevant_ids": ["kg:dept_ece"]
+  },
+  {
+    "id": "q09",
+    "category": "department",
+    "query": "Civil Engineering department overview and HOD",
+    "relevant_ids": ["kg:dept_ce", "kg:hod_ce"]
+  },
+  {
+    "id": "q10",
+    "category": "department",
+    "query": "Mechanical Engineering branch details",
+    "relevant_ids": ["kg:dept_me", "kg:hod_me"]
+  },
+  {
+    "id": "q11",
+    "category": "scholarship",
+    "query": "Are there financial aid programs or Telangana ePASS fee reimbursement?",
+    "relevant_ids": ["kg:scholarship_0", "kg:scholarship_1"]
+  },
+  {
+    "id": "q12",
+    "category": "scholarship",
+    "query": "Discounts or concessions available for sports quota students",
+    "relevant_ids": ["kg:scholarship_2"]
+  },
+  {
+    "id": "q13",
+    "category": "events",
+    "query": "When does the college host its annual technical fest PRAZASTI?",
+    "relevant_ids": ["kg:event_0"]
+  },
+  {
+    "id": "q14",
+    "category": "events",
+    "query": "Tell me about SAMISTI cultural event on campus",
+    "relevant_ids": ["kg:event_1"]
+  },
+  {
+    "id": "q15",
+    "category": "infrastructure",
+    "query": "Which building houses the AI and ML department classrooms?",
+    "relevant_ids": ["kg:building_block_a"]
+  },
+  {
+    "id": "q16",
+    "category": "infrastructure",
+    "query": "Where are the Data Science and Cyber Security departments located?",
+    "relevant_ids": ["kg:building_block_b"]
+  },
+  {
+    "id": "q17",
+    "category": "facilities",
+    "query": "Is there accommodation or hostel available for girls on campus?",
+    "relevant_ids": ["kg:facility_2"]
+  },
+  {
+    "id": "q18",
+    "category": "facilities",
+    "query": "Information about the Central Library and study resources",
+    "relevant_ids": ["kg:facility_1"]
+  },
+  {
+    "id": "q19",
+    "category": "clubs",
+    "query": "Which student club focuses on coding and programming?",
+    "relevant_ids": ["kg:club_2"]
+  },
+  {
+    "id": "q20",
+    "category": "curriculum",
+    "query": "Operating Systems subject syllabus and details",
+    "relevant_ids": ["kg:subj_CS402"]
+  },
+  {
+    "id": "q21",
+    "category": "curriculum",
+    "query": "Natural Language Processing course in AI & ML",
+    "relevant_ids": ["kg:subj_AI403"]
+  },
+  {
+    "id": "q22",
+    "category": "management",
+    "query": "Who are the principal, chairman, and directors managing the college?",
+    "relevant_ids": ["kg:management", "kg:college"]
+  }
+]

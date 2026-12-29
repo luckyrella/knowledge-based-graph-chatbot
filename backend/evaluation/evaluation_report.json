@@ -1,0 +1,1778 @@
+{
+  "embedding_provider": "local_tfidf",
+  "embedding_model": "tfidf-bigram-v1",
+  "embedding_dim": 1024,
+  "dataset_size": 22,
+  "k_values": [
+    1,
+    3,
+    5
+  ],
+  "comparison": [
+    {
+      "mode": "lexical",
+      "num_queries": 22,
+      "mrr": 0.7045,
+      "precision@1": 0.6364,
+      "recall@1": 0.5,
+      "hit_rate@1": 0.6364,
+      "precision@3": 0.2727,
+      "recall@3": 0.6818,
+      "hit_rate@3": 0.8182,
+      "precision@5": 0.1727,
+      "recall@5": 0.7045,
+      "hit_rate@5": 0.8182
+    },
+    {
+      "mode": "semantic",
+      "num_queries": 22,
+      "mrr": 0.6098,
+      "precision@1": 0.5455,
+      "recall@1": 0.4318,
+      "hit_rate@1": 0.5455,
+      "precision@3": 0.2424,
+      "recall@3": 0.5909,
+      "hit_rate@3": 0.6818,
+      "precision@5": 0.1636,
+      "recall@5": 0.6591,
+      "hit_rate@5": 0.7273
+    },
+    {
+      "mode": "hybrid",
+      "num_queries": 22,
+      "mrr": 0.5924,
+      "precision@1": 0.5,
+      "recall@1": 0.3864,
+      "hit_rate@1": 0.5,
+      "precision@3": 0.2424,
+      "recall@3": 0.5909,
+      "hit_rate@3": 0.6818,
+      "precision@5": 0.1545,
+      "recall@5": 0.6364,
+      "hit_rate@5": 0.7273
+    }
+  ],
+  "details": {
+    "lexical": {
+      "summary": {
+        "mode": "lexical",
+        "num_queries": 22,
+        "mrr": 0.7045,
+        "precision@1": 0.6364,
+        "recall@1": 0.5,
+        "hit_rate@1": 0.6364,
+        "precision@3": 0.2727,
+        "recall@3": 0.6818,
+        "hit_rate@3": 0.8182,
+        "precision@5": 0.1727,
+        "recall@5": 0.7045,
+        "hit_rate@5": 0.8182
+      },
+      "per_query": [
+        {
+          "id": "q01",
+          "category": "fees",
+          "query": "How much tuition do B.Tech students pay per year for convener and management seats?",
+          "relevant_ids": [
+            "kg:fees"
+          ],
+          "retrieved_ids": [
+            "kg:admissions",
+            "kg:course_1",
+            "kg:fees",
+            "kg:sem_mba_2",
+            "kg:subj_MB203"
+          ],
+          "reciprocal_rank": 0.3333,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q02",
+          "category": "admissions",
+          "query": "What entrance exam and eligibility criteria are required for admission?",
+          "relevant_ids": [
+            "kg:admissions"
+          ],
+          "retrieved_ids": [
+            "kg:admissions",
+            "kg:scholarship_1",
+            "kg:course_3",
+            "kg:scholarship_4",
+            "kg:scholarship_2"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q03",
+          "category": "placements",
+          "query": "What is the highest salary package and placement statistics?",
+          "relevant_ids": [
+            "kg:placements"
+          ],
+          "retrieved_ids": [
+            "kg:placements",
+            "kg:subj_AI303",
+            "kg:sem_cse_aiml_3",
+            "kg:dept_cse"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q04",
+          "category": "hod",
+          "query": "Who is the head of the Artificial Intelligence and Machine Learning department?",
+          "relevant_ids": [
+            "kg:dept_cse_aiml",
+            "kg:hod_cse_aiml"
+          ],
+          "retrieved_ids": [
+            "kg:hod_cse_aiml",
+            "kg:fac_1906611549888",
+            "kg:fac_1906611550080",
+            "kg:fac_1906611547392",
+            "kg:subj_AI401"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 0.5,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 0.5,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 0.5,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q05",
+          "category": "hod",
+          "query": "Who leads the Computer Science and Engineering department?",
+          "relevant_ids": [
+            "kg:dept_cse",
+            "kg:hod_cse"
+          ],
+          "retrieved_ids": [
+            "kg:hod_cse",
+            "kg:fac_1906611325504",
+            "kg:fac_1906611324800",
+            "kg:fac_1906611324224",
+            "kg:fac_1906611325248"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 0.5,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 0.5,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 0.5,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q06",
+          "category": "department",
+          "query": "Tell me about the Data Science engineering branch and its intake",
+          "relevant_ids": [
+            "kg:dept_cse_ds"
+          ],
+          "retrieved_ids": [
+            "kg:subj_DS501",
+            "kg:subj_DS301L",
+            "kg:subj_DS301",
+            "kg:subj_DS601",
+            "kg:sem_cse_ds_3"
+          ],
+          "reciprocal_rank": 0.0,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "hit_rate@5": 0.0
+        },
+        {
+          "id": "q07",
+          "category": "department",
+          "query": "Information about Cyber Security department",
+          "relevant_ids": [
+            "kg:dept_cse_cs"
+          ],
+          "retrieved_ids": [
+            "kg:subj_CS701",
+            "kg:lab_r_bb_102",
+            "kg:room_r_bb_102",
+            "kg:subj_CY301L",
+            "kg:subj_CYE01"
+          ],
+          "reciprocal_rank": 0.0,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "hit_rate@5": 0.0
+        },
+        {
+          "id": "q08",
+          "category": "department",
+          "query": "Details of Electronics and Communication Engineering department",
+          "relevant_ids": [
+            "kg:dept_ece"
+          ],
+          "retrieved_ids": [
+            "kg:hod_ece",
+            "kg:fac_1906611534464",
+            "kg:fac_1906611534976",
+            "kg:subj_EC401L",
+            "kg:fac_1906611534272"
+          ],
+          "reciprocal_rank": 0.0,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "hit_rate@5": 0.0
+        },
+        {
+          "id": "q09",
+          "category": "department",
+          "query": "Civil Engineering department overview and HOD",
+          "relevant_ids": [
+            "kg:dept_ce",
+            "kg:hod_ce"
+          ],
+          "retrieved_ids": [
+            "kg:hod_ce",
+            "kg:fac_1906611532864",
+            "kg:fac_1906611533120",
+            "kg:dept_ce",
+            "kg:fac_1906611533312"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 0.5,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 0.5,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.4,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q10",
+          "category": "department",
+          "query": "Mechanical Engineering branch details",
+          "relevant_ids": [
+            "kg:dept_me",
+            "kg:hod_me"
+          ],
+          "retrieved_ids": [
+            "kg:hod_me",
+            "kg:lab_r_bc_101",
+            "kg:subj_ME302",
+            "kg:lab_r_bc_301",
+            "kg:program_me"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 0.5,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 0.5,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 0.5,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q11",
+          "category": "scholarship",
+          "query": "Are there financial aid programs or Telangana ePASS fee reimbursement?",
+          "relevant_ids": [
+            "kg:scholarship_0",
+            "kg:scholarship_1"
+          ],
+          "retrieved_ids": [
+            "kg:scholarship_0",
+            "kg:subj_MB102",
+            "kg:fees",
+            "kg:sem_mba_1",
+            "kg:facility_10"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 0.5,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 0.5,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 0.5,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q12",
+          "category": "scholarship",
+          "query": "Discounts or concessions available for sports quota students",
+          "relevant_ids": [
+            "kg:scholarship_2"
+          ],
+          "retrieved_ids": [
+            "kg:scholarship_2",
+            "kg:room_r_sc_101",
+            "kg:facility_12",
+            "kg:club_15",
+            "kg:facility_3"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q13",
+          "category": "events",
+          "query": "When does the college host its annual technical fest PRAZASTI?",
+          "relevant_ids": [
+            "kg:event_0"
+          ],
+          "retrieved_ids": [
+            "kg:event_0",
+            "kg:event_1",
+            "kg:event_2",
+            "kg:scholarship_0",
+            "kg:building_auditorium"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q14",
+          "category": "events",
+          "query": "Tell me about SAMISTI cultural event on campus",
+          "relevant_ids": [
+            "kg:event_1"
+          ],
+          "retrieved_ids": [
+            "kg:event_1",
+            "kg:club_4",
+            "kg:event_4",
+            "kg:event_3",
+            "kg:facility_4"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q15",
+          "category": "infrastructure",
+          "query": "Which building houses the AI and ML department classrooms?",
+          "relevant_ids": [
+            "kg:building_block_a"
+          ],
+          "retrieved_ids": [
+            "kg:subj_CS601L",
+            "kg:lab_r_ba_101",
+            "kg:building_block_a",
+            "kg:ra_1786976778075696006",
+            "kg:room_r_ba_101"
+          ],
+          "reciprocal_rank": 0.3333,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q16",
+          "category": "infrastructure",
+          "query": "Where are the Data Science and Cyber Security departments located?",
+          "relevant_ids": [
+            "kg:building_block_b"
+          ],
+          "retrieved_ids": [
+            "kg:lab_r_bb_102",
+            "kg:room_r_bb_102",
+            "kg:building_block_b",
+            "kg:lab_r_bb_101",
+            "kg:room_r_bb_101"
+          ],
+          "reciprocal_rank": 0.3333,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q17",
+          "category": "facilities",
+          "query": "Is there accommodation or hostel available for girls on campus?",
+          "relevant_ids": [
+            "kg:facility_2"
+          ],
+          "retrieved_ids": [
+            "kg:building_hostel_block",
+            "kg:facility_2",
+            "kg:facility_16",
+            "kg:facility_4",
+            "kg:facility_12"
+          ],
+          "reciprocal_rank": 0.5,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q18",
+          "category": "facilities",
+          "query": "Information about the Central Library and study resources",
+          "relevant_ids": [
+            "kg:facility_1"
+          ],
+          "retrieved_ids": [
+            "kg:facility_1",
+            "kg:room_r_lb_102",
+            "kg:lab_r_lb_102",
+            "kg:building_library_block",
+            "kg:subj_CS701"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q19",
+          "category": "clubs",
+          "query": "Which student club focuses on coding and programming?",
+          "relevant_ids": [
+            "kg:club_2"
+          ],
+          "retrieved_ids": [
+            "kg:club_7",
+            "kg:club_9",
+            "kg:club_13",
+            "kg:club_6",
+            "kg:club_3"
+          ],
+          "reciprocal_rank": 0.0,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "hit_rate@5": 0.0
+        },
+        {
+          "id": "q20",
+          "category": "curriculum",
+          "query": "Operating Systems subject syllabus and details",
+          "relevant_ids": [
+            "kg:subj_CS402"
+          ],
+          "retrieved_ids": [
+            "kg:subj_CS402",
+            "kg:sem_cse_4",
+            "kg:fac_1906611326656",
+            "kg:subj_EC401",
+            "kg:subj_EC501"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q21",
+          "category": "curriculum",
+          "query": "Natural Language Processing course in AI & ML",
+          "relevant_ids": [
+            "kg:subj_AI403"
+          ],
+          "retrieved_ids": [
+            "kg:subj_AI403",
+            "kg:sem_cse_aiml_4",
+            "kg:fac_1906611551232",
+            "kg:subj_CS601L",
+            "kg:lab_r_ba_101"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q22",
+          "category": "management",
+          "query": "Who are the principal, chairman, and directors managing the college?",
+          "relevant_ids": [
+            "kg:college",
+            "kg:management"
+          ],
+          "retrieved_ids": [
+            "kg:management",
+            "kg:room_r_ab_201",
+            "kg:building_admin_block",
+            "kg:fac_1906611534848",
+            "kg:building_main_block"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 0.5,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 0.5,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 0.5,
+          "hit_rate@5": 1.0
+        }
+      ]
+    },
+    "semantic": {
+      "summary": {
+        "mode": "semantic",
+        "num_queries": 22,
+        "mrr": 0.6098,
+        "precision@1": 0.5455,
+        "recall@1": 0.4318,
+        "hit_rate@1": 0.5455,
+        "precision@3": 0.2424,
+        "recall@3": 0.5909,
+        "hit_rate@3": 0.6818,
+        "precision@5": 0.1636,
+        "recall@5": 0.6591,
+        "hit_rate@5": 0.7273
+      },
+      "per_query": [
+        {
+          "id": "q01",
+          "category": "fees",
+          "query": "How much tuition do B.Tech students pay per year for convener and management seats?",
+          "relevant_ids": [
+            "kg:fees"
+          ],
+          "retrieved_ids": [
+            "kg:fees",
+            "kg:admissions",
+            "kg:management",
+            "kg:fac_1906611540608",
+            "kg:sem_mba_2"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q02",
+          "category": "admissions",
+          "query": "What entrance exam and eligibility criteria are required for admission?",
+          "relevant_ids": [
+            "kg:admissions"
+          ],
+          "retrieved_ids": [
+            "kg:admissions",
+            "kg:scholarship_1",
+            "kg:course_3",
+            "kg:scholarship_2",
+            "kg:scholarship_0"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q03",
+          "category": "placements",
+          "query": "What is the highest salary package and placement statistics?",
+          "relevant_ids": [
+            "kg:placements"
+          ],
+          "retrieved_ids": [
+            "kg:subj_AI303",
+            "kg:sem_cse_aiml_3",
+            "kg:placements",
+            "kg:academic_system",
+            "kg:club_16"
+          ],
+          "reciprocal_rank": 0.3333,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q04",
+          "category": "hod",
+          "query": "Who is the head of the Artificial Intelligence and Machine Learning department?",
+          "relevant_ids": [
+            "kg:dept_cse_aiml",
+            "kg:hod_cse_aiml"
+          ],
+          "retrieved_ids": [
+            "kg:fac_1906611547712",
+            "kg:fac_1906611546816",
+            "kg:fac_1906611550080",
+            "kg:fac_1906611547200",
+            "kg:fac_1906611549888"
+          ],
+          "reciprocal_rank": 0.0,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "hit_rate@5": 0.0
+        },
+        {
+          "id": "q05",
+          "category": "hod",
+          "query": "Who leads the Computer Science and Engineering department?",
+          "relevant_ids": [
+            "kg:dept_cse",
+            "kg:hod_cse"
+          ],
+          "retrieved_ids": [
+            "kg:hod_cse",
+            "kg:fac_1906611325504",
+            "kg:fac_1906611324800",
+            "kg:fac_1906611327808",
+            "kg:fac_1906611325760"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 0.5,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 0.5,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 0.5,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q06",
+          "category": "department",
+          "query": "Tell me about the Data Science engineering branch and its intake",
+          "relevant_ids": [
+            "kg:dept_cse_ds"
+          ],
+          "retrieved_ids": [
+            "kg:fac_1906611543616",
+            "kg:fac_1906611540096",
+            "kg:fac_1906611539520",
+            "kg:fac_1906611540352",
+            "kg:course_1"
+          ],
+          "reciprocal_rank": 0.0,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "hit_rate@5": 0.0
+        },
+        {
+          "id": "q07",
+          "category": "department",
+          "query": "Information about Cyber Security department",
+          "relevant_ids": [
+            "kg:dept_cse_cs"
+          ],
+          "retrieved_ids": [
+            "kg:subj_CS701",
+            "kg:fac_1906611537280",
+            "kg:fac_1906611537088",
+            "kg:subj_CYE01",
+            "kg:subj_CY301"
+          ],
+          "reciprocal_rank": 0.0,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "hit_rate@5": 0.0
+        },
+        {
+          "id": "q08",
+          "category": "department",
+          "query": "Details of Electronics and Communication Engineering department",
+          "relevant_ids": [
+            "kg:dept_ece"
+          ],
+          "retrieved_ids": [
+            "kg:hod_ece",
+            "kg:fac_1906611534976",
+            "kg:fac_1906611534464",
+            "kg:subj_EC401L",
+            "kg:fac_1906611534272"
+          ],
+          "reciprocal_rank": 0.0,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "hit_rate@5": 0.0
+        },
+        {
+          "id": "q09",
+          "category": "department",
+          "query": "Civil Engineering department overview and HOD",
+          "relevant_ids": [
+            "kg:dept_ce",
+            "kg:hod_ce"
+          ],
+          "retrieved_ids": [
+            "kg:hod_ce",
+            "kg:dept_ce",
+            "kg:fac_1906611532864",
+            "kg:fac_1906611533312",
+            "kg:fac_1906611533120"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 0.5,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.6667,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.4,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q10",
+          "category": "department",
+          "query": "Mechanical Engineering branch details",
+          "relevant_ids": [
+            "kg:dept_me",
+            "kg:hod_me"
+          ],
+          "retrieved_ids": [
+            "kg:hod_me",
+            "kg:subj_ME302",
+            "kg:subj_ME301",
+            "kg:program_me",
+            "kg:dept_me"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 0.5,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 0.5,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.4,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q11",
+          "category": "scholarship",
+          "query": "Are there financial aid programs or Telangana ePASS fee reimbursement?",
+          "relevant_ids": [
+            "kg:scholarship_0",
+            "kg:scholarship_1"
+          ],
+          "retrieved_ids": [
+            "kg:scholarship_0",
+            "kg:fees",
+            "kg:subj_MB102",
+            "kg:college",
+            "kg:sem_mba_1"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 0.5,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 0.5,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 0.5,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q12",
+          "category": "scholarship",
+          "query": "Discounts or concessions available for sports quota students",
+          "relevant_ids": [
+            "kg:scholarship_2"
+          ],
+          "retrieved_ids": [
+            "kg:scholarship_2",
+            "kg:club_15",
+            "kg:facility_3",
+            "kg:fees",
+            "kg:room_r_sc_101"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q13",
+          "category": "events",
+          "query": "When does the college host its annual technical fest PRAZASTI?",
+          "relevant_ids": [
+            "kg:event_0"
+          ],
+          "retrieved_ids": [
+            "kg:management",
+            "kg:facility_6",
+            "kg:building_auditorium",
+            "kg:facility_14",
+            "kg:club_11"
+          ],
+          "reciprocal_rank": 0.0,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "hit_rate@5": 0.0
+        },
+        {
+          "id": "q14",
+          "category": "events",
+          "query": "Tell me about SAMISTI cultural event on campus",
+          "relevant_ids": [
+            "kg:event_1"
+          ],
+          "retrieved_ids": [
+            "kg:event_1",
+            "kg:club_4",
+            "kg:event_0",
+            "kg:event_4",
+            "kg:event_3"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q15",
+          "category": "infrastructure",
+          "query": "Which building houses the AI and ML department classrooms?",
+          "relevant_ids": [
+            "kg:building_block_a"
+          ],
+          "retrieved_ids": [
+            "kg:subj_CS601L",
+            "kg:facility_7",
+            "kg:ra_1786976778075696006",
+            "kg:lab_r_ba_101",
+            "kg:room_r_ba_101"
+          ],
+          "reciprocal_rank": 0.0,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "hit_rate@5": 0.0
+        },
+        {
+          "id": "q16",
+          "category": "infrastructure",
+          "query": "Where are the Data Science and Cyber Security departments located?",
+          "relevant_ids": [
+            "kg:building_block_b"
+          ],
+          "retrieved_ids": [
+            "kg:lab_r_bb_102",
+            "kg:room_r_bb_102",
+            "kg:building_block_b",
+            "kg:lab_r_bb_101",
+            "kg:course_1"
+          ],
+          "reciprocal_rank": 0.3333,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q17",
+          "category": "facilities",
+          "query": "Is there accommodation or hostel available for girls on campus?",
+          "relevant_ids": [
+            "kg:facility_2"
+          ],
+          "retrieved_ids": [
+            "kg:building_hostel_block",
+            "kg:facility_2",
+            "kg:facility_16",
+            "kg:facility_4",
+            "kg:facility_14"
+          ],
+          "reciprocal_rank": 0.5,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q18",
+          "category": "facilities",
+          "query": "Information about the Central Library and study resources",
+          "relevant_ids": [
+            "kg:facility_1"
+          ],
+          "retrieved_ids": [
+            "kg:facility_1",
+            "kg:room_r_lb_102",
+            "kg:lab_r_lb_102",
+            "kg:building_library_block",
+            "kg:room_r_lb_201"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q19",
+          "category": "clubs",
+          "query": "Which student club focuses on coding and programming?",
+          "relevant_ids": [
+            "kg:club_2"
+          ],
+          "retrieved_ids": [
+            "kg:club_16",
+            "kg:club_12",
+            "kg:club_11",
+            "kg:club_2",
+            "kg:club_9"
+          ],
+          "reciprocal_rank": 0.25,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q20",
+          "category": "curriculum",
+          "query": "Operating Systems subject syllabus and details",
+          "relevant_ids": [
+            "kg:subj_CS402"
+          ],
+          "retrieved_ids": [
+            "kg:subj_CS402",
+            "kg:sem_cse_4",
+            "kg:fac_1906611326656",
+            "kg:subj_EC302",
+            "kg:subj_EC401"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q21",
+          "category": "curriculum",
+          "query": "Natural Language Processing course in AI & ML",
+          "relevant_ids": [
+            "kg:subj_AI403"
+          ],
+          "retrieved_ids": [
+            "kg:subj_AI403",
+            "kg:sem_cse_aiml_4",
+            "kg:fac_1906611551232",
+            "kg:course_0",
+            "kg:subj_CS601L"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q22",
+          "category": "management",
+          "query": "Who are the principal, chairman, and directors managing the college?",
+          "relevant_ids": [
+            "kg:college",
+            "kg:management"
+          ],
+          "retrieved_ids": [
+            "kg:management",
+            "kg:room_r_ab_201",
+            "kg:building_admin_block",
+            "kg:fac_1906611534848",
+            "kg:facility_6"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 0.5,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 0.5,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 0.5,
+          "hit_rate@5": 1.0
+        }
+      ]
+    },
+    "hybrid": {
+      "summary": {
+        "mode": "hybrid",
+        "num_queries": 22,
+        "mrr": 0.5924,
+        "precision@1": 0.5,
+        "recall@1": 0.3864,
+        "hit_rate@1": 0.5,
+        "precision@3": 0.2424,
+        "recall@3": 0.5909,
+        "hit_rate@3": 0.6818,
+        "precision@5": 0.1545,
+        "recall@5": 0.6364,
+        "hit_rate@5": 0.7273
+      },
+      "per_query": [
+        {
+          "id": "q01",
+          "category": "fees",
+          "query": "How much tuition do B.Tech students pay per year for convener and management seats?",
+          "relevant_ids": [
+            "kg:fees"
+          ],
+          "retrieved_ids": [
+            "kg:admissions",
+            "kg:fees",
+            "kg:sem_mba_2",
+            "kg:subj_MB203",
+            "kg:subj_MB101"
+          ],
+          "reciprocal_rank": 0.5,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q02",
+          "category": "admissions",
+          "query": "What entrance exam and eligibility criteria are required for admission?",
+          "relevant_ids": [
+            "kg:admissions"
+          ],
+          "retrieved_ids": [
+            "kg:admissions",
+            "kg:scholarship_1",
+            "kg:course_3",
+            "kg:scholarship_2",
+            "kg:scholarship_4"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q03",
+          "category": "placements",
+          "query": "What is the highest salary package and placement statistics?",
+          "relevant_ids": [
+            "kg:placements"
+          ],
+          "retrieved_ids": [
+            "kg:subj_AI303",
+            "kg:placements",
+            "kg:sem_cse_aiml_3",
+            "kg:academic_system",
+            "kg:club_16"
+          ],
+          "reciprocal_rank": 0.5,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q04",
+          "category": "hod",
+          "query": "Who is the head of the Artificial Intelligence and Machine Learning department?",
+          "relevant_ids": [
+            "kg:dept_cse_aiml",
+            "kg:hod_cse_aiml"
+          ],
+          "retrieved_ids": [
+            "kg:fac_1906611550080",
+            "kg:fac_1906611549888",
+            "kg:fac_1906611547392",
+            "kg:fac_1906611550272",
+            "kg:fac_1906611546432"
+          ],
+          "reciprocal_rank": 0.0,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "hit_rate@5": 0.0
+        },
+        {
+          "id": "q05",
+          "category": "hod",
+          "query": "Who leads the Computer Science and Engineering department?",
+          "relevant_ids": [
+            "kg:dept_cse",
+            "kg:hod_cse"
+          ],
+          "retrieved_ids": [
+            "kg:hod_cse",
+            "kg:fac_1906611325504",
+            "kg:fac_1906611324800",
+            "kg:fac_1906611327808",
+            "kg:fac_1906611326016"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 0.5,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 0.5,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 0.5,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q06",
+          "category": "department",
+          "query": "Tell me about the Data Science engineering branch and its intake",
+          "relevant_ids": [
+            "kg:dept_cse_ds"
+          ],
+          "retrieved_ids": [
+            "kg:fac_1906611540352",
+            "kg:subj_DS501",
+            "kg:fac_1906611543616",
+            "kg:fac_1906611540096",
+            "kg:fac_1906611539520"
+          ],
+          "reciprocal_rank": 0.0,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "hit_rate@5": 0.0
+        },
+        {
+          "id": "q07",
+          "category": "department",
+          "query": "Information about Cyber Security department",
+          "relevant_ids": [
+            "kg:dept_cse_cs"
+          ],
+          "retrieved_ids": [
+            "kg:subj_CS701",
+            "kg:subj_CYE01",
+            "kg:subj_CY301L",
+            "kg:room_r_bb_102",
+            "kg:lab_r_bb_102"
+          ],
+          "reciprocal_rank": 0.0,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "hit_rate@5": 0.0
+        },
+        {
+          "id": "q08",
+          "category": "department",
+          "query": "Details of Electronics and Communication Engineering department",
+          "relevant_ids": [
+            "kg:dept_ece"
+          ],
+          "retrieved_ids": [
+            "kg:hod_ece",
+            "kg:fac_1906611534976",
+            "kg:fac_1906611534464",
+            "kg:subj_EC401L",
+            "kg:fac_1906611534272"
+          ],
+          "reciprocal_rank": 0.0,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "hit_rate@5": 0.0
+        },
+        {
+          "id": "q09",
+          "category": "department",
+          "query": "Civil Engineering department overview and HOD",
+          "relevant_ids": [
+            "kg:dept_ce",
+            "kg:hod_ce"
+          ],
+          "retrieved_ids": [
+            "kg:hod_ce",
+            "kg:fac_1906611532864",
+            "kg:dept_ce",
+            "kg:fac_1906611533120",
+            "kg:fac_1906611533312"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 0.5,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.6667,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.4,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q10",
+          "category": "department",
+          "query": "Mechanical Engineering branch details",
+          "relevant_ids": [
+            "kg:dept_me",
+            "kg:hod_me"
+          ],
+          "retrieved_ids": [
+            "kg:hod_me",
+            "kg:subj_ME302",
+            "kg:subj_ME301",
+            "kg:program_me",
+            "kg:lab_r_bc_301"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 0.5,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 0.5,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 0.5,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q11",
+          "category": "scholarship",
+          "query": "Are there financial aid programs or Telangana ePASS fee reimbursement?",
+          "relevant_ids": [
+            "kg:scholarship_0",
+            "kg:scholarship_1"
+          ],
+          "retrieved_ids": [
+            "kg:scholarship_0",
+            "kg:fees",
+            "kg:subj_MB102",
+            "kg:sem_mba_1",
+            "kg:college"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 0.5,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 0.5,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 0.5,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q12",
+          "category": "scholarship",
+          "query": "Discounts or concessions available for sports quota students",
+          "relevant_ids": [
+            "kg:scholarship_2"
+          ],
+          "retrieved_ids": [
+            "kg:scholarship_2",
+            "kg:club_15",
+            "kg:room_r_sc_101",
+            "kg:facility_3",
+            "kg:fees"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q13",
+          "category": "events",
+          "query": "When does the college host its annual technical fest PRAZASTI?",
+          "relevant_ids": [
+            "kg:event_0"
+          ],
+          "retrieved_ids": [
+            "kg:facility_6",
+            "kg:building_auditorium",
+            "kg:management",
+            "kg:facility_14",
+            "kg:club_11"
+          ],
+          "reciprocal_rank": 0.0,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "hit_rate@5": 0.0
+        },
+        {
+          "id": "q14",
+          "category": "events",
+          "query": "Tell me about SAMISTI cultural event on campus",
+          "relevant_ids": [
+            "kg:event_1"
+          ],
+          "retrieved_ids": [
+            "kg:event_1",
+            "kg:club_4",
+            "kg:event_4",
+            "kg:event_3",
+            "kg:event_0"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q15",
+          "category": "infrastructure",
+          "query": "Which building houses the AI and ML department classrooms?",
+          "relevant_ids": [
+            "kg:building_block_a"
+          ],
+          "retrieved_ids": [
+            "kg:subj_CS601L",
+            "kg:lab_r_ba_101",
+            "kg:ra_1786976778075696006",
+            "kg:facility_7",
+            "kg:building_block_a"
+          ],
+          "reciprocal_rank": 0.2,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q16",
+          "category": "infrastructure",
+          "query": "Where are the Data Science and Cyber Security departments located?",
+          "relevant_ids": [
+            "kg:building_block_b"
+          ],
+          "retrieved_ids": [
+            "kg:lab_r_bb_102",
+            "kg:room_r_bb_102",
+            "kg:building_block_b",
+            "kg:lab_r_bb_101",
+            "kg:room_r_bb_101"
+          ],
+          "reciprocal_rank": 0.3333,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q17",
+          "category": "facilities",
+          "query": "Is there accommodation or hostel available for girls on campus?",
+          "relevant_ids": [
+            "kg:facility_2"
+          ],
+          "retrieved_ids": [
+            "kg:building_hostel_block",
+            "kg:facility_2",
+            "kg:facility_16",
+            "kg:facility_4",
+            "kg:facility_14"
+          ],
+          "reciprocal_rank": 0.5,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q18",
+          "category": "facilities",
+          "query": "Information about the Central Library and study resources",
+          "relevant_ids": [
+            "kg:facility_1"
+          ],
+          "retrieved_ids": [
+            "kg:facility_1",
+            "kg:room_r_lb_102",
+            "kg:lab_r_lb_102",
+            "kg:building_library_block",
+            "kg:room_r_lb_201"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q19",
+          "category": "clubs",
+          "query": "Which student club focuses on coding and programming?",
+          "relevant_ids": [
+            "kg:club_2"
+          ],
+          "retrieved_ids": [
+            "kg:club_9",
+            "kg:club_3",
+            "kg:club_13",
+            "kg:club_6",
+            "kg:club_14"
+          ],
+          "reciprocal_rank": 0.0,
+          "precision@1": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "precision@3": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "precision@5": 0.0,
+          "recall@5": 0.0,
+          "hit_rate@5": 0.0
+        },
+        {
+          "id": "q20",
+          "category": "curriculum",
+          "query": "Operating Systems subject syllabus and details",
+          "relevant_ids": [
+            "kg:subj_CS402"
+          ],
+          "retrieved_ids": [
+            "kg:subj_CS402",
+            "kg:sem_cse_4",
+            "kg:fac_1906611326656",
+            "kg:subj_EC401",
+            "kg:subj_EC302"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q21",
+          "category": "curriculum",
+          "query": "Natural Language Processing course in AI & ML",
+          "relevant_ids": [
+            "kg:subj_AI403"
+          ],
+          "retrieved_ids": [
+            "kg:subj_AI403",
+            "kg:sem_cse_aiml_4",
+            "kg:fac_1906611551232",
+            "kg:subj_CS601L",
+            "kg:course_0"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 1.0,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 1.0,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 1.0,
+          "hit_rate@5": 1.0
+        },
+        {
+          "id": "q22",
+          "category": "management",
+          "query": "Who are the principal, chairman, and directors managing the college?",
+          "relevant_ids": [
+            "kg:college",
+            "kg:management"
+          ],
+          "retrieved_ids": [
+            "kg:management",
+            "kg:room_r_ab_201",
+            "kg:building_admin_block",
+            "kg:fac_1906611534848",
+            "kg:facility_6"
+          ],
+          "reciprocal_rank": 1.0,
+          "precision@1": 1.0,
+          "recall@1": 0.5,
+          "hit_rate@1": 1.0,
+          "precision@3": 0.3333,
+          "recall@3": 0.5,
+          "hit_rate@3": 1.0,
+          "precision@5": 0.2,
+          "recall@5": 0.5,
+          "hit_rate@5": 1.0
+        }
+      ]
+    }
+  }
+}

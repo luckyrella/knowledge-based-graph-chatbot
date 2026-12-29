@@ -9,12 +9,22 @@ Usage:
 """
 import os
 import sys
+from pathlib import Path
 from dotenv import load_dotenv
 
-# Load environment variables
-load_dotenv()
+# Ensure project root is in sys.path
+SCRIPT_DIR = Path(__file__).resolve().parent
+PROJECT_ROOT = SCRIPT_DIR.parents[1] if (SCRIPT_DIR.parents[1] / ".env").exists() else SCRIPT_DIR.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
 
-from knowledge_graph.neo4j_service import Neo4jService
+# Load environment variables
+load_dotenv(PROJECT_ROOT / ".env")
+
+try:
+    from database.neo4j.neo4j_service import Neo4jService
+except ImportError:
+    from neo4j_service import Neo4jService
 
 def main():
     print("=" * 65)
@@ -43,9 +53,16 @@ def main():
 
     print("✅ Connection verified successfully!")
 
-    base_dir = os.path.dirname(os.path.abspath(__file__))
-    c_path = os.path.join(base_dir, "data", "college_data.json")
-    f_path = os.path.join(base_dir, "data", "faculty_data.json")
+    c_path = PROJECT_ROOT / "backend" / "data" / "college_data.json"
+    if not c_path.exists():
+        c_path = PROJECT_ROOT / "data" / "college_data.json"
+
+    f_path = PROJECT_ROOT / "backend" / "data" / "faculty_data.json"
+    if not f_path.exists():
+        f_path = PROJECT_ROOT / "data" / "faculty_data.json"
+
+    c_path = str(c_path)
+    f_path = str(f_path)
 
     print(f"📦 Reading dataset from: {c_path}")
     print("⏳ Synchronizing nodes and relationships into Neo4j...")
